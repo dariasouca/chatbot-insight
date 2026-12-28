@@ -4,7 +4,7 @@ import json
 
 import pytest
 
-from insightbot import check_judge, match, pairs, people, prompts
+from insightbot import check_judge, external, match, pairs, people, prompts
 from insightbot.bot import VERSIONS, make_bot
 from insightbot.harness import load_csv
 from insightbot.llm import Declined, FakeLLM
@@ -218,6 +218,45 @@ def test_questions_are_plain_text(tmp_path):
     f = tmp_path / "anna.txt"
     f.write_text("My problem: it's \"odd\" - really.\n\nSecond paragraph?\n\n---\n\n# Two?\n---\n")
     assert people.load_questions(f) == ("anna", ['My problem: it\'s "odd" - really.\n\nSecond paragraph?', "# Two?"])
+
+
+# --- external ---
+
+def test_external_questions():
+    items = external.load_external()
+    assert len(items) == 100 == len({i["question"] for i in items})
+
+
+class Picker(FakeLLM):
+    """Always prefers the reply that contains a word, or always the same place."""
+
+    def __init__(self, word=None):
+        super().__init__()
+        self.word = word
+
+    def json(self, system, prompt, schema):
+        second = prompt.split("REPLY 2")[1]
+        return {"reason": "r", "choice": "1" if self.word is None else "2" if self.word in second else "1"}
+
+
+class BySystem(FakeLLM):
+    """The plain bot says PLAIN, every other one OTHER."""
+
+    def chat(self, system, messages, effort=None):
+        return "PLAIN" if system == prompts.BASE else "OTHER"
+
+
+@pytest.mark.parametrize("word,expected", [("OTHER", 1.0), ("PLAIN", 0.0), (None, 0.5)])
+def test_only_consistent_choices_count(word, expected):
+    row = external.run_question({"id": "q", "question": "Q?"}, BySystem(), FakeLLM(), Picker(word))
+    assert all(row[f"score_{v}"] == expected for v in external.COMPARED)
+    assert set(row) == set(external.FIELDS)
+
+
+def test_external_table():
+    row = external.run_question({"id": "q", "question": "Q?"}, BySystem(), FakeLLM(), Picker("PLAIN"))
+    text = external.tables([row] * 6)
+    assert "the judge prefers A" in text and "CONTROL E (sounds personal, isn't): OK" in text
 
 
 # --- checking the judge ---

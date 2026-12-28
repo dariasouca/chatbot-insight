@@ -28,6 +28,7 @@ Insight is hard to measure, so there are three tests that can contradict each ot
 |---|---|---|
 | **1. Pairs** | Does the advice change when the situation does, and only then? | A judge model with fixed descriptions |
 | **2. Match** (dropped, too easy twice) | Could this advice have been given to anybody? | Plain code counts correct guesses |
+| **Extra: external** | Which reply does an AI judge prefer, on 100 questions from outside? | An AI. It doesn't replace people |
 | **3. People** | Which answer helps a real person more with their own question? | People, without knowing which is which |
 
 **Pairs.** Every message exists twice, word for word the same except for one detail:
@@ -70,6 +71,7 @@ With an Anthropic API key (`MEMORY_API_KEY`, `INSIGHTBOT_API_KEY` or `ANTHROPIC_
 python -m insightbot.pairs --items cake puncture --versions A C --repeats 1 --max-cost 0.1   # small trial
 python -m insightbot.pairs --max-cost 1                                                   # harder development set (dev2)
 python -m insightbot.match --max-cost 1
+python -m insightbot.external --max-cost 1                                                # 100 external questions, AI judge
 python -m insightbot.pairs --tables results/<run>.csv            # the tables again
 python -m insightbot.check_judge sample results/<pairs run>.csv  # grade 40 replies yourself
 python -m insightbot.chat --version C --show                     # try it
@@ -84,7 +86,7 @@ If a run stops halfway, repeat the same command with `--resume`. Everything uses
 | `scenarios/` | The pairs and groups. Start here; no code needed. |
 | `insightbot/prompts.py` | Every instruction the model gets. **Change the bot's behaviour here.** |
 | `insightbot/bot.py` | The versions |
-| `insightbot/pairs.py`, `match.py`, `people.py` | The three tests |
+| `insightbot/pairs.py`, `match.py`, `people.py`, `external.py` | The tests |
 | `insightbot/stats.py` | Averages and intervals |
 | `insightbot/harness.py`, `runner.py` | Running, saving, continuing |
 | `insightbot/llm.py` | The only file that talks to the API |
@@ -92,12 +94,14 @@ If a run stops halfway, repeat the same command with `--resume`. Everything uses
 
 ## Status
 
-- [x] Six versions, three tests, 25 automatic checks
+- [x] Six versions, three tests, 30 automatic checks
 - [x] Reading rules written down before the first run
 - [x] First development run ([`RESULTS.md`](RESULTS.md)): looking for what is specific helps; match test too easy. Cost $0.36
 - [x] Harder pairs and match groups, bots unchanged
 - [x] Second development run ([`RESULTS_2.md`](RESULTS_2.md)): the idea isn't confirmed, match test dropped. Cost $0.38
 - [ ] Judge checked by a person
+- [x] External comparison built: 100 AI-written questions from outside, AI judge
+- [ ] Run of the external comparison
 - [ ] People test with at least 10 people
 - [ ] Held-out test (only if there is a gain to confirm)
 

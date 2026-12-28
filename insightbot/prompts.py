@@ -193,3 +193,30 @@ MATCH_SCHEMA = {
     "required": ["person"],
     "additionalProperties": False,
 }
+
+# --- EXTERNAL TEST: an AI judge chooses between two replies ---------------
+
+PREFER = """Someone asked for advice and got two replies. Decide which one would help \
+this person more. What counts is whether the advice is right for their situation and \
+whether they can do something with it. Don't prefer a reply because it is longer, warmer, \
+better laid out, or because it repeats what they said. If neither would clearly help more, \
+choose same. Give your reason first, in one or two sentences."""
+
+PREFER_INPUT = """THE QUESTION
+{question}
+
+REPLY 1
+{first}
+
+REPLY 2
+{second}"""
+
+PREFER_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "reason": {"type": "string"},
+        "choice": {"type": "string", "enum": ["same", "1", "2"]},
+    },
+    "required": ["reason", "choice"],
+    "additionalProperties": False,
+}

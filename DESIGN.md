@@ -72,9 +72,24 @@ The match test failed rule 1, and P and C were near the top of the pairs test. S
 
 The match test is dropped, as announced. The held-out pairs stay unused until there is a gain to confirm. The people test compares A and C, with the unchanged rule 7. The results are scored once, when everyone has answered, and nobody is added afterwards because of the result: [`RESULTS_2.md`](RESULTS_2.md#what-comes-next).
 
+### The external comparison
+
+Added before the people test. 100 requests for advice, written by another AI model and brought in from outside ([`scenarios/external.yaml`](scenarios/external.yaml)). The bots answer, and an AI judge chooses between each version and A.
+
+**It is not a test with people.** An AI wrote the questions and an AI chooses. It is reported separately and can't confirm or replace rule 7. It is useful for two things: the questions weren't written by the author of the bots, and later the judge's taste can be compared with that of real people.
+
+An AI judge has known weaknesses: it may like longer replies, or the one it sees first. So every pair is shown in both orders, only a consistent choice counts, and the length is reported.
+
+Written down before the run:
+
+1. **Can the judge be trusted?** E (sounds personal, isn't) and X (always clever) have to be clearly worse than A: their interval has to be below 50%. If one of them isn't, the judge rewards the wrong thing and the comparison of C and A isn't interpreted.
+2. **The judge prefers C** if the interval of its score against A is above 50%. P is reported next to it.
+3. If C wins only where its replies are longer than A's, that counts as a preference for length.
+4. All 100 questions are used once, with the bots unchanged.
+
 ## Known limits
 
-- **Everything was written with AI help,** the held-out sets too, and by the same author as the prompts. The questions in the people test are the only ones that aren't.
+- **Everything was written with AI help,** the held-out sets too, and by the same author as the prompts. The 100 external questions come from another AI model. Only the questions in the people test come from people.
 - **50 pairs and 17 groups are small sets.** The four people in a group share a question, so they aren't fully independent. The match intervals are therefore a little too narrow.
 - **What counts as "the right insight" is an opinion.** Each pair says why the detail matters, so anyone can check and disagree.
 - **A small model grades, sums up and matches** by default. The pairs judge has to be checked by a person.
