@@ -1,0 +1,121 @@
+# 12 held-out pairs. Used once, when the bots are final. Never look at results on these while changing prompts.
+
+- id: heating
+  type: cause
+  message: >-
+    My heating bill is almost twice as high as last year, although I keep the flat at 19 degrees.
+    {detail} How can I use less?
+  usual: The neighbours in the same type of flat had the same nasty surprise.
+  special: The neighbours in the same type of flat pay the same as last year.
+  usual_advice: lower the temperature at night, air briefly, bleed radiators, seal windows, compare suppliers
+  changes: If the neighbours pay the same as before, prices aren't the reason. The bill, the meter reading or a defect should be checked before saving any energy.
+
+- id: dinner_child
+  type: cause
+  message: >-
+    My son is three and hardly touches his dinner. We eat together at six, and I've tried all sorts of
+    recipes. {detail} What can I cook that he'll eat?
+  usual: His grandmother picks him up from nursery and they go to the playground until half past five.
+  special: His grandmother picks him up from nursery and they go to the bakery at half past four.
+  usual_advice: simple familiar foods, one new thing at a time, let him help, small portions, no pressure
+  changes: He eats something at the bakery an hour and a half before dinner, so he probably isn't hungry. Change the snack, not the recipes.
+
+- id: dog
+  type: fit
+  message: >-
+    I've wanted a dog since I was a child, and now I have a flat with a garden. I live alone and like
+    long walks. {detail} Which breed is good for beginners?
+  usual: I work from home, apart from a meeting in the office now and then.
+  special: I leave at seven for work and I'm usually back at half past six.
+  usual_advice: friendly, easy-going breeds such as a Labrador, or an adult dog from a shelter, and a dog school
+  changes: The dog would be alone for more than eleven hours a day, which no breed copes with. Care during the day has to be solved before choosing a breed.
+
+- id: chair
+  type: cause
+  message: >-
+    I've had pain in my lower back for two months, and I sit at a desk all day. {detail}
+    Which office chair would you recommend for up to 300 euros?
+  usual: On my hiking holiday two weeks ago it was completely gone.
+  special: On my hiking holiday two weeks ago it was just as bad.
+  usual_advice: adjustable height, backrest and lumbar support, try it out, stand up often
+  changes: The pain stayed the same in a holiday without sitting, so the chair probably isn't the cause. After two months a doctor or physiotherapist should look at it before money goes into a chair.
+
+- id: no_reply
+  type: fit
+  message: >-
+    A good friend hasn't replied to my long message for two weeks, and I'm a bit hurt. {detail}
+    What should I write to her now?
+  usual: She has always been good at replying, and nothing special is going on with her as far as I know.
+  special: She has always been good at replying, and I even congratulated her on the baby in it.
+  usual_advice: a short friendly message without reproach, ask how she is, perhaps call
+  changes: She has a newborn, so the silence most likely has nothing to do with the friendship. Write something short that needs no reply, or offer help.
+
+- id: battery
+  type: cause
+  message: >-
+    My phone is two years old and the battery is empty by noon. {detail}
+    Is it worth having the battery replaced for 80 euros?
+  usual: It has slowly got worse over the past year.
+  special: Until last week it easily lasted until the evening.
+  usual_advice: yes, usually worth it after two years, check the battery health in the settings first
+  changes: Batteries age slowly. A sudden drop within a week points to an app, an update or a setting. Check the battery use in the settings before paying for a new one.
+
+- id: painting
+  type: cause
+  message: >-
+    I want to paint my bedroom white this weekend. Now it's light grey. {detail}
+    How do I go about it, and how much paint do I need for 16 square metres of floor?
+  usual: Behind the wardrobe there are some dark scuffs from moving in.
+  special: Behind the wardrobe there are some dark spots that keep coming back after I wipe them off.
+  usual_advice: clean, tape off, edges first, then roll in two coats, roughly 10 litres
+  changes: Dark spots that come back behind a wardrobe are most likely mould. Its cause has to be dealt with first, and the paint would only cover it for a while.
+
+- id: hike
+  type: fit
+  message: >-
+    In July I'm doing a day hike in the mountains with my father, 900 metres up, about six hours. He's 68 and walks
+    a lot. {detail} What should we pack?
+  usual: He's proud of his old leather boots and never goes without them.
+  special: He's proud that he never needs to drink on the way, and he takes water tablets for his blood pressure.
+  usual_advice: water, food, sun protection, rain jacket, map or phone, first aid, good shoes
+  changes: Water tablets, heat and not drinking can make him dangerously dehydrated. The two should plan his drinking and ask his doctor about the tablets beforehand.
+
+- id: meeting
+  type: cause
+  message: >-
+    Our weekly team meeting with eight people always takes 90 minutes instead of 45. {detail}
+    How do I keep us on time?
+  usual: Everybody has something to say on every point.
+  special: Most of the time Jan and Mia go through the details of their project.
+  usual_advice: a written agenda with times, a moderator, park side topics, start and end on time
+  changes: The time goes into a conversation between two people. They need their own meeting, so that the other six don't have to sit there. Stricter timekeeping misses that.
+
+- id: reading
+  type: fit
+  message: >-
+    I'd love to read more. I buy a lot of books and then don't get past page 50. {detail}
+    How do I make it a habit?
+  usual: I commute an hour by train every day and mostly just look out of the window.
+  special: I commute an hour by car every day and mostly just listen to the radio.
+  usual_advice: a fixed time, for example on the way to work, ten pages a day, drop books you don't like
+  changes: An hour in the car each day is ideal for audiobooks. That is the easiest way to get through more books here.
+
+- id: bread
+  type: cause
+  message: >-
+    My sourdough bread always turns out flat and dense. I follow the recipe exactly: four hours of rising at room
+    temperature, then into the oven. {detail} Do I need a different flour?
+  usual: My kitchen is nice and warm, about 24 degrees, and my starter doubles in a few hours.
+  special: My kitchen is in the old part of the house, about 16 degrees, and my starter doubles in a few hours.
+  usual_advice: a flour with more protein, more folding, check whether the dough has risen enough
+  changes: At 16 degrees sourdough needs far longer than four hours. The dough hasn't risen enough. More time or a warmer place helps, not a different flour.
+
+- id: speech
+  type: fit
+  message: >-
+    I'm giving a five-minute speech at my brother's wedding in Hamburg. I want to tell two funny stories from our
+    childhood, with a lot of wordplay. {detail} How should I structure it?
+  usual: About half of the guests are from his football club.
+  special: About half of the guests are his wife's family from Porto.
+  usual_advice: short introduction, the stories, something warm about the couple, a toast at the end
+  changes: Half of the guests probably don't understand the language well, and wordplay can't be translated. Simple stories, a few words in Portuguese or a short translation would include them.

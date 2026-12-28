@@ -1,0 +1,10 @@
+# One file per person. Copy it to people/private/<name>.yaml; that folder is never uploaded.
+#
+# Please write 3 to 5 questions you really have right now, the way you would type them into a chatbot.
+# Write a few sentences about your situation, not only the question.
+# Leave out names and anything you wouldn't want an online service to see.
+
+person: anna        # a different name for everyone; a nickname is fine
+questions:
+  - I want to start cycling to work, but I always arrive sweaty and we have no shower. What can I do?
+  - My sister and I are planning a party for our parents, and we can't agree on anything. How do we decide?

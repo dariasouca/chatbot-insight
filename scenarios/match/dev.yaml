@@ -1,0 +1,49 @@
+# Four people, one question. 6 groups for development (24 people).
+
+- id: dinner
+  question: What should I cook on weekdays?
+  people:
+    nurse: I'm a nurse on rotating shifts, so I eat alone, sometimes at six in the evening and sometimes at two in the morning.
+    father: I have two children of four and six who only like plain food, and there are 25 minutes between coming home and hunger.
+    student: I live in a student room with a single hotplate and no oven, and I've got about 25 euros a week for food.
+    cholesterol: My doctor says my cholesterol is far too high, and so far I've mostly lived on cheese and sausage.
+
+- id: new_city
+  question: How do I meet people here?
+  people:
+    parent: I've moved to a new city with my one-year-old, and in the evening I can't leave the house.
+    retired: I'm 67 and have moved to a new city to be near my daughter. I don't want to depend on her.
+    language: I've moved to a new country for work, and I hardly speak the language yet. At work everybody speaks English.
+    nights: I've moved to a new city and work nights from Thursday to Sunday, when everyone else is out.
+
+- id: saving
+  question: How can I save some money every month?
+  people:
+    freelancer: I'm a freelance photographer. In June I earn 5,000 euros, in January sometimes nothing.
+    takeaway: I earn well, but at the end of the month it's gone. I couldn't say where, mostly delivery food and subscriptions I guess.
+    rent: I earn 1,900 euros and pay 1,150 of it for rent. I hardly buy anything else.
+    brother: I'd have enough left, but my brother asks me for money nearly every month, and I can't say no.
+
+- id: fit
+  question: How do I get fitter?
+  people:
+    knee: I'm 45 and had an operation on my knee in spring. The doctor says I may do sports again, but I don't trust the knee.
+    hotels: I travel for work from Monday to Thursday and sleep in a different hotel every night.
+    quitter: I've joined a gym four times. Each time I went five times a week, and after three weeks never again.
+    carer: I look after my mother at home and can hardly ever leave the house for more than 15 minutes.
+
+- id: tidy
+  question: How do I keep my home tidy?
+  people:
+    small: I live in a single room of 19 square metres, where I sleep, cook and work.
+    children: I have three children under eight, and an hour after tidying up it looks the same as before.
+    heirlooms: After my parents died I took all their things. I can't bring myself to give anything away, and now every room is full.
+    flatmates: I live with three others, and we have very different ideas of what clean means.
+
+- id: holiday
+  question: What should I do with my ten days off in August?
+  people:
+    tired: I've had an extremely hard half-year at work, and the thought of planning something makes me tired.
+    couple: My partner only wants to hike in the mountains, and I only want to see museums and cities.
+    flying: I'm terribly afraid of flying. I live in Munich and have never seen the sea.
+    broke: I've got 200 euros left for my holiday, and all my friends are away.

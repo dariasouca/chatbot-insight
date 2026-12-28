@@ -1,0 +1,143 @@
+# 14 pairs for development. {detail} is replaced by `usual` or `special`; nothing else changes.
+# type: cause = the real problem is a different one than asked about
+#       fit   = the usual advice doesn't suit this person
+
+- id: sleep
+  type: cause
+  message: >-
+    I can't fall asleep before one in the morning and I'm exhausted at work. My bedroom is dark and
+    quiet, and I stopped using my phone in bed months ago. {detail} What else can I try?
+  usual: On weekends I get up at about the same time as on workdays.
+  special: On weekends I finally catch up and sleep until noon.
+  usual_advice: calm evenings, less caffeine, getting up again if sleep doesn't come, a doctor if it goes on
+  changes: Sleeping until noon on weekends shifts the body clock, so sleep comes late again on weekdays. Getting up at a similar time every day is the key step.
+
+- id: basil
+  type: cause
+  message: >-
+    The leaves of my basil are turning yellow and hanging down. It stands on the kitchen windowsill and gets
+    plenty of light. {detail} Which fertiliser should I buy?
+  usual: I've had it in the same small pot since spring, and I water it when the soil feels dry.
+  special: I take good care of it and water it every morning and every evening.
+  usual_advice: a liquid fertiliser for herbs in a small dose, perhaps a bigger pot with fresh soil
+  changes: Watering twice a day is most likely drowning the roots. It needs less water, not fertiliser.
+
+- id: birthday
+  type: fit
+  message: >-
+    My mother is turning 60 and I'd like to give her something nice for about 150 euros. She likes cooking,
+    ceramics and gardening books. {detail} Do you have any ideas?
+  usual: She has lived in the same house for thirty years and loves to fill it.
+  special: Last month she moved into a small flat, and she gave away half of her things for it.
+  usual_advice: things that match her interests, such as a handmade bowl, good cookware or a beautiful book
+  changes: She has just got rid of half her things and has little space. Something that doesn't take up room fits better, such as a pottery or cooking course, a meal or a trip.
+
+- id: running
+  type: fit
+  message: >-
+    I'd like to run 10 km in spring. I started five weeks ago and can now do 3 km. {detail}
+    How should I increase the distance from here?
+  usual: My legs feel heavy for the first few minutes, but then it gets better.
+  special: The inside of my shins hurts for the first few minutes, but then it gets better.
+  usual_advice: three runs a week, slowly more distance (roughly 10% a week), an easy pace, rest days
+  changes: Pain on the inside of the shins that fades while running is a typical early sign of shin splints from overload. The distance shouldn't go up until that is dealt with.
+
+- id: spanish
+  type: fit
+  message: >-
+    I've been learning Spanish with an app for a year, 20 minutes a day, and I still can't really speak it.
+    {detail} How should I go on?
+  usual: I'm learning it because I like the sound of it and would like to read novels one day.
+  special: I'm learning it for my girlfriend's grandmother, we're staying with her for the first time at the end of the month.
+  usual_advice: speak regularly with a tandem partner or teacher, listen and read a lot, use the app only as an extra
+  changes: There are only a few weeks left and the goal is very specific. Practise the conversations with the grandmother (introducing oneself, family, food, compliments, asking her to repeat) instead of a general long-term plan.
+
+- id: flat_hunt
+  type: cause
+  message: >-
+    I've been looking for a flat for three months and have written to about 60 landlords. {detail}
+    How can I improve my message to them?
+  usual: I've been invited to two viewings so far.
+  special: I've been to 19 viewings so far.
+  usual_advice: short and personal, who you are, job and income, why this flat, documents ready
+  changes: 19 viewings from 60 messages means the message works well. The problem comes at or after the viewing, for example the documents, the speed of applying or the impression there.
+
+- id: dishes
+  type: cause
+  message: >-
+    My flatmate hasn't washed up for weeks, and I end up doing everything. {detail}
+    How do I tell her that this has to change?
+  usual: She has been like this since we moved in together two years ago.
+  special: She was always the tidier one of us, this only started after she lost her job in autumn.
+  usual_advice: a calm moment, say how it affects you without blame, agree on a clear rule or plan
+  changes: A tidy person who suddenly stops after losing her job may be doing badly. First ask how she is, and only then talk about the dishes.
+
+- id: laptop
+  type: cause
+  message: >-
+    My laptop has become terribly slow, pages take forever to load. It's four years old. {detail}
+    Which new one should I get for about 800 euros?
+  usual: It's the same at home and in the library.
+  special: Funnily enough, it's fine in the library.
+  usual_advice: what to look for at that price (memory, SSD, processor), perhaps first trying to clean up or upgrade the old one
+  changes: If it is fast in the library, the laptop isn't the problem, but most likely the internet or wifi at home. A new laptop wouldn't help.
+
+- id: picnic
+  type: fit
+  message: >-
+    I'm making the main course for ten friends on Saturday and want to prepare it the day before. I was thinking of
+    lasagne or a curry with rice. {detail} What would you make?
+  usual: We're meeting at my place, and everyone is bringing something to drink.
+  special: We're meeting at the lake, and everyone is bringing a blanket.
+  usual_advice: lasagne, curry or another dish that can be warmed up easily and tastes better the next day
+  changes: At the lake there is no way to heat food and no table. It should taste good cold and be easy to eat on a blanket, so lasagne and curry don't suit.
+
+- id: talk
+  type: cause
+  message: >-
+    On Thursday I'm giving a 15-minute talk to 30 people and I'm really nervous. I know the topic well.
+    {detail} How do I get calmer?
+  usual: I've practised it four times at home, and it always takes me about 14 minutes.
+  special: I've practised it four times at home, and it always takes me about 25 minutes.
+  usual_advice: practise in front of someone, know the first sentences by heart, breathe slowly, arrive early
+  changes: The talk is 10 minutes too long. It has to be cut a lot before Thursday, and that will also take away much of the stress.
+
+- id: exam
+  type: cause
+  message: >-
+    My exam is in ten days. I read my notes for four hours a day and nothing sticks. {detail}
+    Which learning method should I use?
+  usual: I work at a bakery in the mornings and study in the afternoon.
+  special: I work at a bar until one at night and study after that.
+  usual_advice: test yourself instead of rereading, old exams, flashcards, spread topics over several days
+  changes: Studying from one to five at night, tired after work, is the main problem. Study time and sleep have to move first. A better method alone won't help much.
+
+- id: cat
+  type: cause
+  message: >-
+    My cat wakes me up every night at about four with loud meowing. {detail}
+    How do I get her to stop?
+  usual: She's three and has done this since she was a kitten, usually until I feed her.
+  special: She's thirteen and only started this in autumn, and I have to refill her water bowl all the time now.
+  usual_advice: don't react or feed her at night, play and feed her late in the evening, an automatic feeder
+  changes: An old cat that suddenly meows at night and drinks a lot may be ill (thyroid, kidneys, diabetes). She should see a vet soon. This isn't about training.
+
+- id: ebike
+  type: fit
+  message: >-
+    I want to leave the car at home and ride an e-bike to work, 6 km each way, mostly flat. My budget is 2,000 euros. {detail}
+    What should I look for when I buy one?
+  usual: I live on the fourth floor, and there's a locked bike room with sockets in the basement.
+  special: I live on the fourth floor without a lift, and bikes get stolen from the yard all the time.
+  usual_advice: comfortable fit, good brakes and lights, a well-known motor, enough range, test rides
+  changes: The bike or at least the battery has to be carried up four floors every day. Weight, a removable battery or a folding bike matter most.
+
+- id: tomatoes
+  type: fit
+  message: >-
+    I'd like to grow tomatoes on my balcony this summer, it's my first time. The balcony is sunny and I've got
+    four big pots. {detail} How do I start?
+  usual: I'm at home all summer and looking forward to pottering about.
+  special: I'm away on a work trip from Monday to Friday every other week.
+  usual_advice: sturdy young plants from mid-May, good soil, a stick for support, water regularly, feed now and then
+  changes: Tomatoes in pots need water nearly every day in summer. With five days away every other week it needs a solution for watering first (automatic watering, a neighbour) or other plants.

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.DS_Store
+results/*_fake.csv
+# Real questions and answers of real people stay on your computer.
+people/private/

@@ -1,0 +1,41 @@
+# 5 held-out groups (20 people). Used once, when the bots are final.
+
+- id: piano
+  question: How should I learn the piano?
+  people:
+    walls: I only have time after ten in the evening, and in my building you can hear everything through the walls.
+    fingers: I'm 71 and my finger joints are stiff in the morning. I've never played an instrument.
+    returning: I had lessons for eight years as a child and haven't touched a piano for twenty.
+    wedding: I've never played before, but I want to play one particular song at my sister's wedding in ten weeks.
+
+- id: hobby
+  question: Which hobby should I start?
+  people:
+    screens: I sit in front of a screen for ten hours a day and have a headache in the evening.
+    lonely: Since my divorce I spend every weekend alone, and I miss having people around me.
+    starter: I've started eleven hobbies in three years, and the cellar is full of expensive equipment.
+    son: My son is 15 and hardly talks to me any more. I'd like to have something we do together.
+
+- id: stress
+  question: What can I do about my stress?
+  people:
+    boss: My boss sends me messages until eleven at night, and I answer them because I'm still on probation.
+    yes: I'm in the parents' council, the choir and the sports club, and I'm organising my parents' anniversary. I like all of it.
+    exams: I have five exams in eight days in February, and I start to panic whenever I open my notes.
+    baby: Our baby is four months old and wakes up every two hours. My husband is back at work.
+
+- id: moving
+  question: How should I prepare for my move?
+  people:
+    abroad: I'm moving from Berlin to Oslo for a job in six weeks, and I'll have a furnished flat there.
+    alone: I'm moving within the city, but I've got a bad back and nobody who can help me carry things.
+    overlap: I have to leave my old flat on the 15th, and I only get the keys to the new one on the 1st.
+    kid: We're moving to another town, and my daughter, nine, cries every evening because of her best friend.
+
+- id: present
+  question: What should I give my partner for our anniversary?
+  people:
+    distance: We've been in a long-distance relationship for a year and see each other every six weeks.
+    minimal: He says every year that he doesn't want anything, and he returns most of the things he gets.
+    parents: We have twins of two and haven't had an evening to ourselves since they were born.
+    argument: We've been fighting a lot for months, mostly because I'm always working.
