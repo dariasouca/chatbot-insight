@@ -1,0 +1,203 @@
+# 100 requests for advice, written by another AI model and brought in from outside this project.
+# No person wrote them, so they can't be used in the people test. Wording unchanged.
+
+- id: q001
+  question: "I've been working at the same company for three years, and I feel like I'm not learning anything anymore. My salary is decent and my colleagues are nice, but I dread Mondays. How do I know if it's time to leave?"
+- id: q002
+  question: "My best friend recently started spending more time with another group of friends. Nothing bad has happened between us, but I feel like I'm being replaced. Should I say something?"
+- id: q003
+  question: "I keep buying things online whenever I've had a stressful day. It's not causing financial problems yet, but I don't like how dependent I've become on shopping to feel better. How can I change this?"
+- id: q004
+  question: "I want to start exercising regularly, but every time I make a strict schedule, I abandon it after two weeks. What could I do differently?"
+- id: q005
+  question: "My parents expect me to visit them every weekend. I love them, but sometimes I just want to spend Saturday alone. How do I explain this without hurting them?"
+- id: q006
+  question: "I'm finishing university soon, and everyone around me seems to know exactly what they want to do. I have several interests but no clear direction. How should I choose?"
+- id: q007
+  question: "My boyfriend is very affectionate when we're together but barely communicates when we're apart. I don't know whether our communication styles are simply different or whether I should be concerned."
+- id: q008
+  question: "I've been offered a job abroad, but my grandmother is getting older and I'm worried about missing the remaining time I have with her. How do people make decisions like this?"
+- id: q009
+  question: "I spend hours planning my day and making lists, but somehow I still don't accomplish much. Am I making productivity unnecessarily complicated?"
+- id: q010
+  question: "A friend made a joke about my appearance in front of other people. Everyone laughed, including me, but it bothered me afterwards. Is it worth bringing up?"
+- id: q011
+  question: "I'm 32 and considering going back to university. Financially, it would be difficult for a few years, and I feel embarrassed about starting again at my age. Is this a reasonable decision?"
+- id: q012
+  question: "My partner and I have very different approaches to money. I prefer saving, while he believes we should enjoy life now. How can we find a compromise without constantly arguing?"
+- id: q013
+  question: "I recently became a manager, and I'm struggling to give negative feedback to people who used to be my colleagues. How do I handle this professionally?"
+- id: q014
+  question: "I have a hobby that I really enjoy, and people keep telling me I should turn it into a business. Part of me worries that monetising it would ruin the enjoyment. What should I consider?"
+- id: q015
+  question: "My brother only contacts me when he needs something. He's not necessarily rude, but I feel like our relationship has become transactional. What should I do?"
+- id: q016
+  question: "I always feel guilty when I'm resting, even after finishing everything I needed to do. I keep thinking I should be learning something or working towards another goal. How do I stop?"
+- id: q017
+  question: "Someone I dated briefly has contacted me again after six months. I liked them, but they were inconsistent before. I'm curious whether things could be different this time."
+- id: q018
+  question: "My landlord takes weeks to respond whenever something breaks. I don't want to create conflict because finding another apartment would be difficult. How should I approach this?"
+- id: q019
+  question: "I want to learn another language, but I can't decide between one that would help my career and one that I'm genuinely interested in. Which should I prioritise?"
+- id: q020
+  question: "I feel uncomfortable when people compliment me. I usually make a joke or immediately point out something negative about myself. Why might I do that?"
+- id: q021
+  question: "I've been offered a promotion that comes with a better salary but significantly more stress. My current position allows me to have a good personal life. I'm struggling to decide whether ambition is worth the sacrifice."
+- id: q022
+  question: "My friend constantly talks about her problems but changes the subject whenever I mention mine. She's going through a difficult period, so I don't want to be unfair. How should I handle it?"
+- id: q023
+  question: "I want to travel alone for the first time, but my family keeps telling me it's dangerous. Their concerns are making me doubt myself. How can I prepare responsibly?"
+- id: q024
+  question: "I've been trying to read more books, but I lose interest halfway through most of them. Should I force myself to finish or accept that some books aren't for me?"
+- id: q025
+  question: "My partner wants us to move in together, and I love him, but I really enjoy having my own space. Does being hesitant mean I'm not ready for a serious relationship?"
+- id: q026
+  question: "I'm constantly comparing my career progression to people I studied with. Even when something good happens to me, I immediately think about someone doing better. How do I break this habit?"
+- id: q027
+  question: "A colleague frequently interrupts me during meetings. I don't think he's doing it intentionally, but it makes it difficult for me to contribute. What's the best way to address it?"
+- id: q028
+  question: "I recently adopted a dog, and although I love him, I'm overwhelmed by how much responsibility it involves. I feel guilty for occasionally missing my old lifestyle."
+- id: q029
+  question: "My friends want to go on an expensive holiday together. I could technically afford it, but I'm saving for something important. How do I decline without making things awkward?"
+- id: q030
+  question: "I find it difficult to maintain friendships because I rarely initiate conversations. I genuinely care about people, but reaching out doesn't come naturally to me. How can I improve?"
+- id: q031
+  question: "I've been learning programming for six months, and AI can now generate most of the code I'm trying to learn. Is it still worth learning programming properly?"
+- id: q032
+  question: "My partner tells me everything about his day, while I prefer keeping certain things to myself. He sometimes interprets this as emotional distance. How can we understand each other better?"
+- id: q033
+  question: "I made a mistake at work last week. Nobody seems particularly concerned, but I keep replaying it in my head and worrying that people have lost confidence in me."
+- id: q034
+  question: "I want to reduce how much time I spend on social media, but it's also how I stay connected with friends who live abroad. How can I find a balance?"
+- id: q035
+  question: "My sister is getting married, and I'm expected to help organise everything. I want to support her, but the amount of work is becoming overwhelming. How do I set limits?"
+- id: q036
+  question: "I've received two job offers. One is from a prestigious company with a demanding culture, and the other is from a smaller company where I really liked the team. How should I evaluate them?"
+- id: q037
+  question: "My boyfriend and I disagree about how often couples should see each other. I would happily spend most evenings together, but he needs more time alone. How do we compromise?"
+- id: q038
+  question: "I have several unfinished personal projects. Every time I get a new idea, I become excited and abandon the previous one. How can I become better at finishing things?"
+- id: q039
+  question: "My neighbour plays loud music late at night. I've spoken to him once, and he apologised, but it keeps happening. What should I do next?"
+- id: q040
+  question: "I'm considering deleting my social media accounts because I feel better when I don't use them. But I'm worried about becoming socially disconnected."
+- id: q041
+  question: "My supervisor gives me very little feedback, so I never know whether I'm doing well. I don't want to appear insecure by constantly asking for reassurance. How should I handle this?"
+- id: q042
+  question: "I've been friends with someone since childhood, but we have very different values now. Our conversations often feel forced. Is it normal to outgrow a friendship without anything bad happening?"
+- id: q043
+  question: "I want to start cooking more at home, but I live alone and often end up wasting ingredients. How can I make cooking practical and enjoyable?"
+- id: q044
+  question: "I'm considering moving to a smaller apartment to save money, but my current apartment makes me genuinely happy. How should I weigh financial savings against quality of life?"
+- id: q045
+  question: "I sometimes agree to things because I don't want to disappoint people, then feel annoyed with them afterwards. How do I become more comfortable saying no?"
+- id: q046
+  question: "I recently failed an important exam despite studying consistently. I'm trying to understand whether my study method was ineffective or whether I simply had a bad day. What should I do before attempting it again?"
+- id: q047
+  question: "My partner is still friends with someone they previously dated. Nothing inappropriate has happened, but I feel uncomfortable. How do I discuss this without becoming controlling?"
+- id: q048
+  question: "I have enough savings to take three months off work, and I'm considering doing it because I feel exhausted. I'm worried employers might judge the gap in my CV."
+- id: q049
+  question: "Whenever I have free time, I end up watching random videos instead of doing things I actually enjoy. Why does relaxing sometimes feel less satisfying than being busy?"
+- id: q050
+  question: "My friend is making a decision that I think will hurt her financially. She hasn't asked for my opinion. Should I say something or respect her independence?"
+- id: q051
+  question: "I've started a new job, and everyone seems much more experienced than me. I hesitate to ask questions because I don't want them to think hiring me was a mistake. How can I get past this?"
+- id: q052
+  question: "My partner rarely apologises directly but usually changes his behaviour after an argument. I appreciate the change, but I still feel like something is missing. Is an apology important if the behaviour improves?"
+- id: q053
+  question: "I want to save more money, but I don't want to spend my twenties constantly denying myself enjoyable experiences. How can I create a sustainable balance?"
+- id: q054
+  question: "My parents keep comparing me to my cousin, who has a completely different career and lifestyle. I've asked them to stop, but they say they're just motivating me."
+- id: q055
+  question: "I have an idea for a small business, but I'm afraid to tell anyone because I don't want negative feedback to discourage me. When is the right time to involve other people?"
+- id: q056
+  question: "I've been living abroad for four years, and recently I've started missing home more than usual. I'm not sure whether I genuinely want to return or whether I'm just going through a lonely period."
+- id: q057
+  question: "My friend often gives unsolicited advice about my relationship. Some of it is useful, but I sometimes feel judged rather than supported. How can I explain that?"
+- id: q058
+  question: "I'm considering buying an expensive laptop for work and personal projects. My current one still functions, but it's frustratingly slow. How do I decide whether the upgrade is justified?"
+- id: q059
+  question: "I struggle to concentrate when working from home, but commuting to the office takes nearly two hours every day. How can I make remote working more effective?"
+- id: q060
+  question: "Someone I respect criticised a project I was really proud of. Their feedback was probably reasonable, but it completely destroyed my motivation. How do I recover from that?"
+- id: q061
+  question: "My company recently hired someone with less experience than me at a higher salary. I know salaries depend on negotiation and market conditions, but I still feel undervalued. What should I do?"
+- id: q062
+  question: "I've been dating someone for two months. They're kind and reliable, but I don't feel the intense excitement I've experienced in previous relationships. Should I give it more time?"
+- id: q063
+  question: "I want to become more knowledgeable about politics and current affairs, but following the news makes me anxious. How can I stay informed without feeling overwhelmed?"
+- id: q064
+  question: "My flatmate and I have different standards of cleanliness. Neither of us thinks we're being unreasonable, but we're constantly annoyed with each other. How can we resolve this?"
+- id: q065
+  question: "I feel like I've spent years pursuing goals that other people expected me to achieve. Now that I've accomplished some of them, I don't know what I actually want for myself."
+- id: q066
+  question: "I have a colleague who takes credit for team achievements but avoids responsibility when something goes wrong. I don't want to get involved in office politics, but it's starting to affect me."
+- id: q067
+  question: "My partner wants children in the future, and I'm genuinely unsure whether I do. We're happy together otherwise. How early do we need to resolve this question?"
+- id: q068
+  question: "I recently started using AI tools for most of my work, and I've become significantly faster. However, I'm worried that I'm gradually losing skills I previously had. How can I prevent that?"
+- id: q069
+  question: "I feel uncomfortable attending social events where I don't know anyone. I usually enjoy myself once I'm there, but getting myself to go is difficult. What can help?"
+- id: q070
+  question: "My parents are approaching retirement, and I'm starting to worry about their future finances. They don't like discussing money with me. How can I approach the subject respectfully?"
+- id: q071
+  question: "I want to negotiate my salary, but I'm not particularly good at talking about my achievements. I tend to assume that good work should speak for itself. How should I prepare?"
+- id: q072
+  question: "My friend told me something confidential, and now another friend is asking me directly about it. I don't want to lie, but I also don't want to betray someone's trust."
+- id: q073
+  question: "I've recently realised that most of my hobbies involve screens. I want to find something more hands-on, but nothing immediately interests me. How should I explore new hobbies?"
+- id: q074
+  question: "My partner is going through a stressful period and has become more withdrawn. I want to support him, but I also don't want to ignore my own emotional needs."
+- id: q075
+  question: "I'm planning to start a master's degree while working part-time. I know it will be demanding, but I'm worried that reducing my working hours would slow down my career."
+- id: q076
+  question: "I recently received a job rejection after reaching the final interview stage. The feedback was vague, and I keep wondering what I did wrong. How can I learn from it without overanalysing everything?"
+- id: q077
+  question: "My family expects everyone to spend Christmas together, but this year I would prefer to travel with my partner. I feel like whatever I choose, someone will be disappointed."
+- id: q078
+  question: "I have a habit of researching purchases for weeks because I'm afraid of choosing the wrong product. Sometimes the time I spend researching seems more valuable than the money I might save."
+- id: q079
+  question: "A close friend has become very successful recently. I'm genuinely happy for her, but I also feel jealous, and I dislike that about myself. How do I deal with these feelings?"
+- id: q080
+  question: "I enjoy my current job, but it doesn't align with what I imagined doing when I was younger. Should I keep pursuing that original ambition or accept that my interests have changed?"
+- id: q081
+  question: "I'm starting a project with two friends. We haven't discussed how responsibilities or potential profits would be divided because it feels awkward at this early stage. Should we establish everything now?"
+- id: q082
+  question: "My partner sometimes needs several hours alone after an argument, whereas I want to resolve things immediately. We both feel misunderstood. How can we handle conflict differently?"
+- id: q083
+  question: "I want to become more confident speaking in meetings, but whenever I prepare something in advance, the conversation moves in a different direction and I don't get to contribute."
+- id: q084
+  question: "I've been trying to maintain a healthier lifestyle, but whenever I have a particularly busy week, all my habits disappear. How can I build routines that survive stressful periods?"
+- id: q085
+  question: "Someone I used to be close with wants to reconnect after we stopped speaking several years ago. I don't hold a grudge, but I'm not sure I want them back in my life."
+- id: q086
+  question: "I have a comfortable job with good benefits, but I've always wanted to work for myself. I don't have a clear business idea yet. How can I explore entrepreneurship without taking unnecessary risks?"
+- id: q087
+  question: "My partner and I have different ideas about what counts as quality time. He enjoys being in the same room doing separate things, while I prefer actively doing something together."
+- id: q088
+  question: "I'm helping a younger colleague learn our systems, but she's started asking me questions she could easily answer herself. How do I encourage independence without being unhelpful?"
+- id: q089
+  question: "I sometimes feel lonely even when I'm surrounded by people. I have friends and a good social life, so I don't really understand what's missing."
+- id: q090
+  question: "I want to buy fewer things and simplify my apartment, but I find it difficult to get rid of items connected to memories. How can I declutter without regretting it?"
+- id: q091
+  question: "My employer offered to pay for additional professional qualifications, but accepting would require me to stay with the company for another two years. I'm not sure whether the opportunity is worth the commitment."
+- id: q092
+  question: "My friend recently apologised for something that happened years ago. I appreciate the apology, but I don't feel ready to become close again. How should I respond?"
+- id: q093
+  question: "I have a difficult time accepting that I can't be excellent at everything. Whenever I'm average at something, I tend to lose interest. How can I enjoy activities without needing to excel?"
+- id: q094
+  question: "My partner and I are considering a long-distance relationship because of a career opportunity. Neither of us wants to prevent the other from progressing, but we're worried about what distance might do to us."
+- id: q095
+  question: "I've been asked to organise an important event at work. I could delegate some responsibilities, but I worry that other people won't do things properly. How can I become better at delegating?"
+- id: q096
+  question: "I'm thinking about changing industries entirely. My existing qualifications would still be useful, but I'd probably have to accept a more junior position initially. How should I evaluate the long-term consequences?"
+- id: q097
+  question: "My friend and I had an argument, and we both said things we probably shouldn't have. I want to apologise, but I don't want my apology to imply that everything was my fault."
+- id: q098
+  question: "I feel like technology has made me impatient. I expect immediate answers, immediate deliveries and immediate progress. How can I become more comfortable with things taking time?"
+- id: q099
+  question: "I've achieved a goal that I've been working towards for years, but instead of feeling satisfied, I've immediately started worrying about what comes next. Why can't I enjoy the achievement?"
+- id: q100
+  question: "I have several important decisions to make about my career, relationship and where I want to live. Each decision affects the others, and I feel like I can't make progress on any of them independently. How should I approach this?"

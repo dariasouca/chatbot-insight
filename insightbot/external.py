@@ -71,11 +71,14 @@ def tables(rows: list[dict]) -> str:
     flips = sum({r[f"first_{v}"], r[f"second_{v}"]} in ({"1"}, {"2"}) for r in rows for v in COMPARED)
     lines += ["", f"POSITION: the judge took the same place in both orders in {flips} of {len(rows) * len(COMPARED)} pairs."]
     if len(rows) >= MIN_ITEMS:
+        caught = True
         for v, who in (("E", "sounds personal, isn't"), ("X", "always clever")):
             high = interval([float(r[f"score_{v}"]) for r in rows])[1]
+            caught = caught and high < 0.5
             lines.append(f"CONTROL {v} ({who}): {'OK, clearly worse than A' if high < 0.5 else 'NOT CAUGHT'}")
         low, high = interval([float(r["score_C"]) for r in rows])
-        lines.append("C AGAINST A: " + ("the judge prefers C" if low > 0.5 else "the judge prefers A" if high < 0.5 else "could be chance"))
+        lines.append("C AGAINST A: " + ("the judge prefers C" if low > 0.5 else "the judge prefers A" if high < 0.5 else "could be chance")
+                     + ("" if caught else " (not interpreted, because a control wasn't caught)"))
     return "\n".join(lines)
 
 
