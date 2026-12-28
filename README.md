@@ -2,12 +2,13 @@
 
 **Does a chatbot see your situation, or does it give everyone the same answer?**
 
-> **Status: first development run done, a harder one comes next.** Found so far, on 14 development pairs:
-> - The plain chatbot falls back on obvious advice. When a detail changes what is right, it gets 70%, otherwise 98%. It usually **mentions the detail, but doesn't build its advice on it**.
-> - A careful prompt and the "usual answer first" version both do clearly better (92% and 95% balanced, plain chatbot 84%).
-> - It isn't shown yet that writing down the obvious first is what helps.
+> **Status: automatic tests done, the people test comes next.** Found so far, on 30 development pairs:
+> - The plain chatbot falls back on obvious advice. When a detail changes what is right, it gets 66%, otherwise 97%. It often **mentions the detail, but doesn't build its advice on it**.
+> - Asking it to look for what is specific is **a trade**: it notices more, and also sees something special where there isn't anything.
+> - The idea this project started with, **writing down the obvious answer first, showed no benefit** on new examples.
+> - All versions rarely question the question itself. Asked "40 GB or unlimited?" by someone who uses 2 GB, they pick one of the two.
 >
-> Details: [`RESULTS.md`](RESULTS.md).
+> Details: [`RESULTS.md`](RESULTS.md), [`RESULTS_2.md`](RESULTS_2.md).
 
 ## The problem
 
@@ -26,7 +27,7 @@ Insight is hard to measure, so there are three tests that can contradict each ot
 | Test | Question | Who decides |
 |---|---|---|
 | **1. Pairs** | Does the advice change when the situation does, and only then? | A judge model with fixed descriptions |
-| **2. Match** | Could this advice have been given to anybody? | Plain code counts correct guesses |
+| **2. Match** (dropped, too easy twice) | Could this advice have been given to anybody? | Plain code counts correct guesses |
 | **3. People** | Which answer helps a real person more with their own question? | People, without knowing which is which |
 
 **Pairs.** Every message exists twice, word for word the same except for one detail:
@@ -95,10 +96,10 @@ If a run stops halfway, repeat the same command with `--resume`. Everything uses
 - [x] Reading rules written down before the first run
 - [x] First development run ([`RESULTS.md`](RESULTS.md)): looking for what is specific helps; match test too easy. Cost $0.36
 - [x] Harder pairs and match groups, bots unchanged
-- [ ] Second development run
+- [x] Second development run ([`RESULTS_2.md`](RESULTS_2.md)): the idea isn't confirmed, match test dropped. Cost $0.38
 - [ ] Judge checked by a person
-- [ ] Held-out test
 - [ ] People test with at least 10 people
+- [ ] Held-out test (only if there is a gain to confirm)
 
 ---
 

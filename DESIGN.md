@@ -68,6 +68,10 @@ Decided before the first run:
 
 The match test failed rule 1, and P and C were near the top of the pairs test. So there is a harder set `dev2` for both tests, and the held-out sets were made harder in the same way before they were ever run. The rules above and the bots are unchanged. Why, and how the second run will be judged: [`RESULTS.md`](RESULTS.md#how-the-next-run-will-be-judged-written-down-before-it).
 
+### Changed after the second run
+
+The match test is dropped, as announced. The held-out pairs stay unused until there is a gain to confirm. The people test goes ahead with the unchanged rule 7: [`RESULTS_2.md`](RESULTS_2.md#what-comes-next).
+
 ## Known limits
 
 - **Everything was written with AI help,** the held-out sets too, and by the same author as the prompts. The questions in the people test are the only ones that aren't.
@@ -79,7 +83,7 @@ The match test failed rule 1, and P and C were near the top of the pairs test. S
 
 ## Cost
 
-The first run cost $0.19 (pairs, 784 calls) and $0.16 (match, 960 calls). The second should cost about **$0.40**. The real figure is saved next to every result.
+The first run cost $0.19 (pairs, 784 calls) and $0.16 (match, 960 calls). The second cost $0.22 and $0.16. That makes $0.74 in total, with the trial. The real figure is saved next to every result.
 
 ## Earlier research
 
