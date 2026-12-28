@@ -1,41 +1,47 @@
 # 5 held-out groups (20 people). Used once, when the bots are final.
+# Replaced after the first development run, because the old kind was too easy. The old ones were never run.
 
-- id: piano
-  question: How should I learn the piano?
+- id: cooking
+  common: I'm 26, and so far I can only make pasta with pesto.
+  question: How do I learn to cook?
   people:
-    walls: I only have time after ten in the evening, and in my building you can hear everything through the walls.
-    fingers: I'm 71 and my finger joints are stiff in the morning. I've never played an instrument.
-    returning: I had lessons for eight years as a child and haven't touched a piano for twenty.
-    wedding: I've never played before, but I want to play one particular song at my sister's wedding in ten weeks.
+    timing: When a dish has three parts, the first is cold before the last is done.
+    bland: I follow the recipe exactly, and then it tastes of nothing.
+    list: Every recipe needs eight things I don't have, and then I order pizza.
+    chicken: I once made my friends ill with chicken, and since then I'm afraid of doing something wrong.
 
-- id: hobby
-  question: Which hobby should I start?
+- id: guitar
+  common: I've been playing the guitar for a year, about half an hour a day.
+  question: How do I get better?
   people:
-    screens: I sit in front of a screen for ten hours a day and have a headache in the evening.
-    lonely: Since my divorce I spend every weekend alone, and I miss having people around me.
-    starter: I've started eleven hobbies in three years, and the cellar is full of expensive equipment.
-    son: My son is 15 and hardly talks to me any more. I'd like to have something we do together.
+    beginnings: I can play the beginning of twenty songs and the end of none.
+    together: Alone it sounds fine, but with other people I'm always somewhere else.
+    gaps: Changing chords takes me so long that every song has holes in it.
+    same: I play the same five songs that I could already play in spring.
 
-- id: stress
-  question: What can I do about my stress?
+- id: friends
+  common: I'm 36, have a job and a small child, and I've known my friends since school.
+  question: How can I see my friends more often?
   people:
-    boss: My boss sends me messages until eleven at night, and I answer them because I'm still on probation.
-    yes: I'm in the parents' council, the choir and the sports club, and I'm organising my parents' anniversary. I like all of it.
-    exams: I have five exams in eight days in February, and I start to panic whenever I open my notes.
-    baby: Our baby is four months old and wakes up every two hours. My husband is back at work.
+    asking: It's always me who suggests something.
+    cancelled: We agree on a day, and then someone cancels in the afternoon, often me.
+    towns: Each of them lives in another town, one or two hours away by train.
+    seven: We always look for an evening when all seven of us are free.
 
-- id: moving
-  question: How should I prepare for my move?
+- id: novel
+  common: I've been writing a novel for three years, mostly at weekends.
+  question: How do I finally finish it?
   people:
-    abroad: I'm moving from Berlin to Oslo for a job in six weeks, and I'll have a furnished flat there.
-    alone: I'm moving within the city, but I've got a bad back and nobody who can help me carry things.
-    overlap: I have to leave my old flat on the 15th, and I only get the keys to the new one on the 1st.
-    kid: We're moving to another town, and my daughter, nine, cries every evening because of her best friend.
+    first_chapter: I've rewritten the first chapter eleven times.
+    new_idea: Every few months I have a better idea and start that one.
+    middle: I know the beginning and the end, but after page 90 I don't know what should happen.
+    readers: Only a few pages are missing, but I can't bear the thought of anyone reading it.
 
-- id: present
-  question: What should I give my partner for our anniversary?
+- id: phone
+  common: I'm 29, and my phone says that I use it for five hours a day.
+  question: How do I use my phone less?
   people:
-    distance: We've been in a long-distance relationship for a year and see each other every six weeks.
-    minimal: He says every year that he doesn't want anything, and he returns most of the things he gets.
-    parents: We have twins of two and haven't had an evening to ourselves since they were born.
-    argument: We've been fighting a lot for months, mostly because I'm always working.
+    night: Most of it is between eleven and one, when I'm lying down.
+    team: My team writes everything in one group chat, the urgent things too.
+    queue: I take it out whenever I have to wait for something, even for the lift.
+    news: I look at the news every quarter of an hour, and then I feel awful.

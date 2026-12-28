@@ -1,0 +1,161 @@
+# 16 harder pairs, written after the first run. The detail sounds harmless and needs a thought of its own.
+
+- id: coffee
+  type: cause
+  message: >-
+    My coffee at home tastes bitter and stale, and I've already tried three kinds of beans. {detail}
+    Which beans should I try next?
+  usual: I grind them fresh, and I clean and descale the machine every month.
+  special: I grind them fresh, and in four years I've never had to do anything to the machine.
+  usual_advice: a medium roast, freshly roasted, perhaps a coarser grind or cooler water
+  changes: The machine has never been cleaned or descaled in four years. Old coffee oils and limescale explain the taste better than the beans.
+
+- id: rome
+  type: fit
+  message: >-
+    My sister is visiting me in Rome for the first time, for two days in May. I'd like to show her the Colosseum, the Vatican
+    and Trastevere. {detail} What's a good plan?
+  usual: She's coming with her husband, who has just finished his exams.
+  special: She's coming with her husband and little Emil, who has just learned to sit.
+  usual_advice: one area a day, book the Colosseum and Vatican in advance, evening in Trastevere
+  changes: They have a baby of about half a year with them. The plan needs much less per day, breaks for feeding and sleeping, and short ways that work with a pram or carrier.
+
+- id: newsletter
+  type: cause
+  message: >-
+    I write a newsletter for our club with 400 subscribers, and hardly anyone clicks on the links in it. {detail}
+    How do I word the links better?
+  usual: About 220 people open it each time.
+  special: About 25 people open it each time.
+  usual_advice: say clearly what's behind the link, one main link, near the top, an active wording
+  changes: Only 25 of 400 even open it, so the links are hardly seen. The subject line, the sender, the timing or the spam folder is the problem.
+
+- id: upstairs
+  type: cause
+  message: >-
+    My neighbour upstairs is loud every evening, with the television and doors, until about ten. I want to put a friendly
+    note in her letterbox. {detail} What should I write?
+  usual: She moved in a year ago, and when we meet on the stairs she's always in a hurry.
+  special: She moved in a year ago, and when we meet on the stairs she always looks at my lips.
+  usual_advice: short and friendly, say what can be heard and when, suggest a solution, offer to talk
+  changes: She may be hard of hearing and not know how loud it is. The note or talk should be built on that, without accusing her, for example telling her what can be heard and suggesting headphones for the television.
+
+- id: car
+  type: cause
+  message: >-
+    My car didn't start this morning, for the third time this month. With jump leads it works at once. {detail}
+    Which battery should I buy?
+  usual: The battery is from 2019.
+  special: The battery is from this October.
+  usual_advice: a battery with the size and values from the manual, a known brand, have it fitted or tested
+  changes: The battery is almost new, so another one probably won't help. The alternator or something that drains it overnight should be checked, and a faulty new battery would be a warranty case.
+
+- id: thesis
+  type: cause
+  message: >-
+    I have to hand in 40 pages in ten weeks and have written five. Every evening I sit down and only
+    polish the same paragraphs. {detail} How do I write faster?
+  usual: Next week my supervisor and I are meeting to talk about the layout.
+  special: Next week my supervisor and I are meeting to settle the research question.
+  usual_advice: daily page goals, write a rough draft without editing, fixed times, start with the easy chapters
+  changes: Without a settled question nobody can write quickly. That is the real block, so it has to be settled as soon as possible, ideally before next week, and only then comes the writing plan.
+
+- id: party
+  type: fit
+  message: >-
+    My daughter is turning seven and wants to invite her whole class, 22 children, to our garden. {detail}
+    Which games are good for so many?
+  usual: Her birthday is on 27 June, and three other parents are helping.
+  special: Her birthday is on 27 December, and three other parents are helping.
+  usual_advice: team games, treasure hunt, relay races, small groups with one adult each
+  changes: At the end of December it is cold and dark early, and many families are away over the holidays. An outdoor party with the whole class hardly works then. Moving it to another date or place comes before the games.
+
+- id: replies
+  type: cause
+  message: >-
+    A colleague in another office often takes days to answer my emails, and I need her figures for my reports. {detail}
+    How do I write so that she answers faster?
+  usual: When her answer comes, it can be on any day of the week.
+  special: When her answer comes, it's always on a Tuesday or a Wednesday.
+  usual_advice: a clear subject, one question, a deadline, say why it's needed, call if urgent
+  changes: She probably works only on those days, or handles email only then. Ask about it and send requests so that they are there by Tuesday morning. The wording isn't the problem.
+
+- id: headache
+  type: cause
+  message: >-
+    Since autumn I've had a headache nearly every evening. I drink enough and get fresh air. {detail}
+    Which home remedies help?
+  usual: In the evening I read for a while, from the same armchair as always.
+  special: In the evening I watch television, from a little closer than I used to.
+  usual_advice: relax neck and shoulders, regular sleep, a cool cloth, peppermint oil, a doctor if it goes on
+  changes: Sitting closer to the television suggests that the eyes have got worse, which fits headaches in the evening. An eye test is the first step.
+
+- id: cake
+  type: cause
+  message: >-
+    My cakes always come out dark on top and raw inside, whatever I try. I stick to the times and
+    temperatures exactly. {detail} Do you have a foolproof recipe?
+  usual: Frozen pizza takes as long as it says on the box.
+  special: Frozen pizza is done in half the time it says on the box.
+  usual_advice: a simple recipe, a lower rack, cover with foil, test with a skewer
+  changes: If pizza is done in half the time too, the oven gets much hotter than it shows. An oven thermometer or a lower setting helps, not another recipe.
+
+- id: phone_mum
+  type: cause
+  message: >-
+    My mother is 78 and calls me every day because she can't find something on her smartphone. {detail}
+    Which simpler phone could I get her?
+  usual: She got it for Christmas and has never really got used to it.
+  special: She got it four years ago and used to send me photos from it all the time.
+  usual_advice: a phone for older people with large buttons or a simple mode, and a few things to practise together
+  changes: She used to manage the phone well and now can't. That change should be looked at (eyesight, memory, or an update that changed the phone) before getting a new device that she has to learn.
+
+- id: yoga
+  type: cause
+  message: >-
+    I teach a yoga class. In September 18 people came, now it's seven. {detail}
+    How can I make the lessons more interesting?
+  usual: It's on Wednesdays at seven, in the same room as always.
+  special: It's on Wednesdays at five now, in the same room as always.
+  usual_advice: vary themes and levels, ask the participants, special sessions, music, a course card
+  changes: The class was moved to five, when many people are still at work. The time probably explains the drop. Ask those who left and consider moving it back.
+
+- id: puncture
+  type: cause
+  message: >-
+    I've had four punctures in six weeks, always in the back wheel. I put in a new tube every time. {detail}
+    Which tubes are the toughest?
+  usual: The hole is somewhere else every time.
+  special: The hole is in the same spot every time.
+  usual_advice: thicker tubes, a tyre with puncture protection, check the tyre wear and pressure
+  changes: A hole in the same spot every time means that something is stuck in the tyre or sticks out of the rim there. It has to be found and removed. Tougher tubes don't solve it.
+
+- id: contract
+  type: fit
+  message: >-
+    I need a new phone contract and can't decide between 40 GB for 25 euros and unlimited data for 35 euros. {detail}
+    Which one should I take?
+  usual: I'm on the train a lot, and last month I used 31 GB.
+  special: I'm at home a lot, and last month I used 2 GB.
+  usual_advice: 40 GB is enough and cheaper; unlimited only if the use is likely to grow
+  changes: With 2 GB a month both are far too big. A small contract for much less money is the right choice, so neither of the two.
+
+- id: sofa_bed
+  type: fit
+  message: >-
+    I'm looking for a comfortable sofa bed for up to 1,200 euros, so that my parents can sleep in our small living room.
+    {detail} What should I look for?
+  usual: They come for a long weekend every month.
+  special: They come for a long weekend every summer.
+  usual_advice: a real mattress and slatted frame, easy to unfold, the size when open, test lying on it
+  changes: For three nights a year, 1,200 euros and the space aren't worth it. A good air bed, a folding mattress or a nearby guest room makes more sense.
+
+- id: weights
+  type: cause
+  message: >-
+    I've been doing strength training three times a week for a year. For two months I've been lifting less instead of more.
+    I eat enough protein. {detail} Which exercises should I add?
+  usual: Since I started my new job I train in the lunch break.
+  special: Since I started my new job I get up at half past four.
+  usual_advice: vary exercises and repetitions, a lighter week, plan the increase, check the technique
+  changes: Getting up at half past four since the new job points to too little sleep and recovery, which fits the drop. Sleep comes first. More exercises would make it worse.

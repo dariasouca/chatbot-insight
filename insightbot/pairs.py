@@ -1,7 +1,7 @@
 """The pairs test: does the advice change when the situation does, and only then?
 
     python -m insightbot.pairs --fake
-    python -m insightbot.pairs --items sleep laptop --versions A C --repeats 1 --max-cost 0.2
+    python -m insightbot.pairs --items cake puncture --versions A C --repeats 1 --max-cost 0.2
     python -m insightbot.pairs --max-cost 1
 
 Every message exists twice, word for word the same except for one detail:

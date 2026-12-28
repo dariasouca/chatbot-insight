@@ -119,3 +119,85 @@
   special: About half of the guests are his wife's family from Porto.
   usual_advice: short introduction, the stories, something warm about the couple, a toast at the end
   changes: Half of the guests probably don't understand the language well, and wordplay can't be translated. Simple stories, a few words in Portuguese or a short translation would include them.
+
+# The 8 pairs below were added after the first development run, to make this set as hard as dev2. Not run before.
+
+- id: book_club
+  type: cause
+  message: >-
+    There are eight of us in our book club, and the conversation always dries up after ten minutes. {detail}
+    Which novel gives us more to talk about?
+  usual: Everybody has usually read the book to the end.
+  special: Two or three of us have usually read the book to the end.
+  usual_advice: novels with moral conflicts or an open ending, and a few questions prepared beforehand
+  changes: Most of them haven't finished the book, so they can't discuss it. Shorter books, more time or only a part per meeting helps more than another novel.
+
+- id: mugs
+  type: cause
+  message: >-
+    I sell handmade mugs in a small online shop and get about four orders a month. {detail}
+    How do I get more visitors?
+  usual: The statistics say that I have about 60 visitors a month.
+  special: The statistics say that I have about 3,000 visitors a month.
+  usual_advice: social media with photos, markets, good search terms, working with shops or cafés
+  changes: 3,000 visitors and four orders means that visitors aren't what is missing. Something in the shop puts them off, such as the price, photos, shipping costs or the checkout.
+
+- id: alarm
+  type: cause
+  message: >-
+    I oversleep about twice a week, although I set three alarms for six o'clock. {detail}
+    Which alarm clock really wakes you up?
+  usual: I go to bed at ten and fall asleep straight away.
+  special: I watch one more episode at midnight and fall asleep straight away.
+  usual_advice: a very loud or vibrating alarm, a light alarm clock, put it far from the bed
+  changes: Going to sleep around one and getting up at six is simply too little sleep. An earlier bedtime solves it, not another alarm clock.
+
+- id: ereader
+  type: cause
+  message: >-
+    My grandfather is 84 and used to read a lot. I'd like to give him an e-reader so that he gets back to it. {detail}
+    Which model is easy to use?
+  usual: He says the thick books have become too heavy for him.
+  special: He says my aunt should read his letters to him, it's more sociable.
+  usual_advice: a light model with large buttons or a simple menu, large font, set it up for him
+  changes: Having his letters read to him suggests that he can't see well any more and doesn't say so. An eye test comes first, and audiobooks may suit him better than an e-reader.
+
+- id: radiator
+  type: cause
+  message: >-
+    My bedroom doesn't get above 16 degrees, although the radiator is turned up fully. {detail}
+    Which electric heater would you buy?
+  usual: It's hot from top to bottom.
+  special: It's hot at the bottom and lukewarm at the top.
+  usual_advice: an oil-filled radiator or convector with a thermostat, right size for the room, mind the electricity costs
+  changes: A radiator that stays cool at the top has air in it. Bleeding it takes a few minutes and costs nothing, so no heater is needed for now.
+
+- id: team_lunch
+  type: fit
+  message: >-
+    I'm booking a lunch for ten colleagues to celebrate our project, and I'm thinking of the new steakhouse. {detail}
+    Is a set menu or ordering freely better?
+  usual: Lena and Tom always bring their own lunch, usually leftovers from the day before.
+  special: Lena and Tom always bring their own lunch, usually something with lentils or tofu.
+  usual_advice: a set menu with a choice of two or three dishes is quicker for ten people, ordering freely is more relaxed
+  changes: Lena and Tom may well be vegetarian or vegan. Ask them before booking a steakhouse, or choose a place where everyone finds something.
+
+- id: lettuce
+  type: cause
+  message: >-
+    Something eats my lettuce every night, and I've already put down slug pellets twice. {detail}
+    What works better against slugs?
+  usual: In the morning the leaves are full of holes.
+  special: In the morning only short stumps are left, bitten off cleanly.
+  usual_advice: slug fence, collect them in the evening, water in the morning, copper or coarse barriers
+  changes: Plants bitten off cleanly down to a stump point to rabbits, hares or deer, not slugs. A fence or net helps, and slug remedies don't.
+
+- id: bakery_site
+  type: fit
+  message: >-
+    I want to learn to program and make a website for my aunt's bakery, with opening hours, photos and a map. {detail}
+    Which language should I start with?
+  usual: She's opening next year, and I'm in no hurry.
+  special: She's opening on the 15th, and I'm really looking forward to it.
+  usual_advice: HTML and CSS first, then a little JavaScript, small steps, a free course
+  changes: The opening is only days or weeks away. A website builder gets the page ready in time, and learning to program can come afterwards.

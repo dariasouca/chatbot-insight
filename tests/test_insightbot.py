@@ -12,7 +12,7 @@ from insightbot.llm import Declined, FakeLLM
 
 # --- examples ---
 
-@pytest.mark.parametrize("which,count", [("dev", 14), ("heldout", 12)])
+@pytest.mark.parametrize("which,count", [("dev", 14), ("dev2", 16), ("heldout", 20)])
 def test_pairs_are_well_formed(which, count):
     items = pairs.load_pairs(which)
     assert len(items) == count == len({i["id"] for i in items})
@@ -25,7 +25,7 @@ def test_pairs_are_well_formed(which, count):
         assert abs(len(i["usual"]) - len(i["special"])) <= 60
 
 
-@pytest.mark.parametrize("which,count", [("dev", 6), ("heldout", 5)])
+@pytest.mark.parametrize("which,count", [("dev", 6), ("dev2", 6), ("heldout", 5)])
 def test_groups_are_well_formed(which, count):
     groups = match.load_groups(which)
     assert len(groups) == count
@@ -33,11 +33,15 @@ def test_groups_are_well_formed(which, count):
         assert len(g["people"]) == 4 and g["question"].endswith("?")
         lengths = [len(t) for t in g["people"].values()]
         assert max(lengths) < 2.5 * min(lengths)
+        # In the harder groups the shared part is told once, and every message contains it.
+        assert ("common" in g) == (which != "dev")
+        assert all(match.message_of(g, p).startswith(g.get("common", "")) for p in g["people"])
 
 
 def test_heldout_shares_nothing_with_dev():
     for load in (pairs.load_pairs, match.load_groups):
-        assert not {x["id"] for x in load("dev")} & {x["id"] for x in load("heldout")}
+        dev = {x["id"] for which in ("dev", "dev2") for x in load(which)}
+        assert not dev & {x["id"] for x in load("heldout")}
 
 
 # --- bots ---
@@ -142,12 +146,12 @@ class Matcher(FakeLLM):
 
 
 def test_matcher_sees_only_the_bare_advice():
-    group, judge = match.load_groups("dev")[0], Matcher()
-    row = match.run_person(group, "nurse", "A", 1, FakeLLM("SECRET REPLY"), FakeLLM(), judge)
+    group, judge = match.load_groups("dev2")[0], Matcher()
+    row = match.run_person(group, "waste", "A", 1, FakeLLM("SECRET REPLY"), FakeLLM(), judge)
     boil, guess = judge.prompts
     assert "SECRET REPLY" in boil and not any(t.strip() in boil for t in group["people"].values())
-    assert "SECRET REPLY" not in guess and "Cook soup" in guess
-    assert row["hit"] == int(row["guessed"] == "nurse")
+    assert guess.count(group["common"]) == 1 and "SECRET REPLY" not in guess and "Cook soup" in guess
+    assert row["hit"] == int(row["guessed"] == "waste")
     first = guess.split("1. ")[1].split("\n")[0]
     assert group["people"][row["guessed"]].strip() == first
 

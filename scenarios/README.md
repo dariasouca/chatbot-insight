@@ -1,9 +1,9 @@
 # The examples
 
-| Folder | What's in it | Development | Held out |
-|---|---|---|---|
-| `pairs/` | One message in two forms. A single detail decides whether the usual advice is right. | 14 pairs | 12 pairs |
-| `match/` | One question asked by four people in different situations | 6 groups (24 people) | 5 groups (20 people) |
+| Folder | What's in it | First round (`dev`) | Harder (`dev2`) | Held out |
+|---|---|---|---|---|
+| `pairs/` | One message in two forms. A single detail decides whether the usual advice is right. | 14 pairs | 16 pairs | 20 pairs |
+| `match/` | One question asked by four people in different situations | 6 groups (24 people) | 6 groups (24 people) | 5 groups (20 people) |
 
 No code needed. A good pair passes this check:
 

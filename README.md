@@ -2,7 +2,12 @@
 
 **Does a chatbot see your situation, or does it give everyone the same answer?**
 
-> **Status: built, not run yet.** There are no results so far. How they will be read is already written down in [`DESIGN.md`](DESIGN.md#how-the-results-will-be-read).
+> **Status: first development run done, a harder one comes next.** Found so far, on 14 development pairs:
+> - The plain chatbot falls back on obvious advice. When a detail changes what is right, it gets 70%, otherwise 98%. It usually **mentions the detail, but doesn't build its advice on it**.
+> - A careful prompt and the "usual answer first" version both do clearly better (92% and 95% balanced, plain chatbot 84%).
+> - It isn't shown yet that writing down the obvious first is what helps.
+>
+> Details: [`RESULTS.md`](RESULTS.md).
 
 ## The problem
 
@@ -61,8 +66,8 @@ python -m insightbot.match --fake
 With an Anthropic API key (`MEMORY_API_KEY`, `INSIGHTBOT_API_KEY` or `ANTHROPIC_API_KEY`):
 
 ```bash
-python -m insightbot.pairs --items sleep laptop --versions A C --repeats 1 --max-cost 0.1   # small trial
-python -m insightbot.pairs --max-cost 1
+python -m insightbot.pairs --items cake puncture --versions A C --repeats 1 --max-cost 0.1   # small trial
+python -m insightbot.pairs --max-cost 1                                                   # harder development set (dev2)
 python -m insightbot.match --max-cost 1
 python -m insightbot.pairs --tables results/<run>.csv            # the tables again
 python -m insightbot.check_judge sample results/<pairs run>.csv  # grade 40 replies yourself
@@ -86,9 +91,11 @@ If a run stops halfway, repeat the same command with `--resume`. Everything uses
 
 ## Status
 
-- [x] Six versions, three tests, 22 automatic checks
+- [x] Six versions, three tests, 24 automatic checks
 - [x] Reading rules written down before the first run
-- [ ] First development run
+- [x] First development run ([`RESULTS.md`](RESULTS.md)): looking for what is specific helps; match test too easy. Cost $0.36
+- [x] Harder pairs and match groups, bots unchanged
+- [ ] Second development run
 - [ ] Judge checked by a person
 - [ ] Held-out test
 - [ ] People test with at least 10 people

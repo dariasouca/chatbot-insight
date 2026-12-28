@@ -64,10 +64,14 @@ Decided before the first run:
 
 "Clearly" always means: the 95% interval of the difference doesn't include 0.
 
+### Changed after the first run
+
+The match test failed rule 1, and P and C were near the top of the pairs test. So there is a harder set `dev2` for both tests, and the held-out sets were made harder in the same way before they were ever run. The rules above and the bots are unchanged. Why, and how the second run will be judged: [`RESULTS.md`](RESULTS.md#how-the-next-run-will-be-judged-written-down-before-it).
+
 ## Known limits
 
 - **Everything was written with AI help,** the held-out sets too, and by the same author as the prompts. The questions in the people test are the only ones that aren't.
-- **26 pairs and 11 groups are small sets.** The four people in a group share a question, so they aren't fully independent. The match intervals are therefore a little too narrow.
+- **50 pairs and 17 groups are small sets.** The four people in a group share a question, so they aren't fully independent. The match intervals are therefore a little too narrow.
 - **What counts as "the right insight" is an opinion.** Each pair says why the detail matters, so anyone can check and disagree.
 - **A small model grades, sums up and matches** by default. The pairs judge has to be checked by a person.
 - **The people who take part are probably friends,** not a random sample.
@@ -75,7 +79,7 @@ Decided before the first run:
 
 ## Cost
 
-Not run yet. Going by the earlier projects, a full development run of both tests should cost roughly **$0.30 to $0.50**. The real figure is saved next to every result.
+The first run cost $0.19 (pairs, 784 calls) and $0.16 (match, 960 calls). The second should cost about **$0.40**. The real figure is saved next to every result.
 
 ## Earlier research
 

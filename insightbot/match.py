@@ -1,7 +1,7 @@
 """The match test: could this advice have been given to anybody?
 
     python -m insightbot.match --fake
-    python -m insightbot.match --items dinner --versions A C --repeats 1 --max-cost 0.2
+    python -m insightbot.match --items money --versions A C --repeats 1 --max-cost 0.2
     python -m insightbot.match --max-cost 1
 
 Four people ask the same question. The bot answers one of them. The answer is boiled down
@@ -28,7 +28,8 @@ def load_groups(which: str) -> list[dict]:
 
 
 def message_of(group: dict, person: str) -> str:
-    return f"{group['people'][person].strip()} {group['question']}"
+    """`common` is what all four have in common (only in the harder groups)."""
+    return " ".join(filter(None, (group.get("common"), group["people"][person].strip(), group["question"])))
 
 
 def run_person(group: dict, person: str, version: str, run_no: int, llm, helper, judge) -> dict:
@@ -41,7 +42,7 @@ def run_person(group: dict, person: str, version: str, run_no: int, llm, helper,
     order = list(group["people"])
     random.Random(f"{group['id']} {person} {run_no}").shuffle(order)
     answer = judge.json(prompts.MATCH, prompts.MATCH_INPUT.format(
-        question=group["question"],
+        question=" ".join(filter(None, (group.get("common"), group["question"]))),
         people="\n".join(f"{n}. {group['people'][p].strip()}" for n, p in enumerate(order, 1)),
         advice="\n".join(f"- {a}" for a in advice) or "(none)"), prompts.MATCH_SCHEMA)
     guessed = order[int(answer["person"]) - 1]

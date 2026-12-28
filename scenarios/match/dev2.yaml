@@ -1,0 +1,55 @@
+# 6 harder groups, written after the first run. The four people are the same except for one sentence.
+
+- id: evening_meal
+  common: I'm 34, live alone and get home from the office at about seven.
+  question: What should I cook in the evening?
+  people:
+    bored: On Sunday I make a big pot of something, and by Wednesday I can't look at it any more.
+    pans: I enjoy cooking, but afterwards the dirty pans stand there until the weekend.
+    hungry: When I come in I'm so hungry that I eat half a loaf of bread standing up.
+    waste: Every Friday I throw away half of the vegetables I've bought.
+
+- id: money
+  common: I'm 31, live alone and have 2,400 euros a month after tax.
+  question: How can I save something every month?
+  people:
+    surprises: It works for a few months, and then the car insurance or the dentist comes and it's all gone.
+    evenings: I hardly buy anything for myself, but I'm out with friends four evenings a week.
+    parcels: After a bad day I order something online, and most of it stays in the cupboard.
+    back: I put 300 euros aside on the first, and by the twentieth I've taken it back.
+
+- id: exercise
+  common: I'm 42, work in an office and haven't done any sport for years.
+  question: How do I finally get some regular exercise?
+  people:
+    evening: I always plan it for after work, and then the day has used me up.
+    watched: In a gym I have the feeling that everybody is looking at me.
+    clock: After ten minutes on a treadmill I look at the time every thirty seconds.
+    all_in: When I start something I do it every day, until something hurts.
+
+- id: bad_sleep
+  common: I'm 38 and have been sleeping badly for months.
+  question: How can I sleep better?
+  people:
+    lists: As soon as the light is off, I go through everything I have to do tomorrow.
+    three: I fall asleep at once, and at three I lie awake and look at the clock.
+    sofa: I doze off on the sofa at nine, and when I go to bed at eleven I'm wide awake.
+    snoring: My husband snores, and I lie there waiting for it to start again.
+
+- id: french
+  common: I've been learning French for two years and go to a class once a week.
+  question: How do I get better?
+  people:
+    films: I understand my teacher well, but in films it's just noise.
+    silent: I can write a decent letter, but when someone talks to me, nothing comes out.
+    words: I learn thirty words a week, and a month later they're gone.
+    uncorrected: I chat with a friend from Lyon every day, and she's too polite to say when something is wrong.
+
+- id: office
+  common: I work in an office, and at six I often have the feeling that I haven't finished anything.
+  question: How do I get more done?
+  people:
+    messages: Every few minutes a message comes in, and I answer it straight away.
+    helper: Colleagues come to me with their problems, because I know how everything works.
+    small: I do the small things first, so that I have a clear head for the big one.
+    polish: I rewrite every report three or four times before I send it.
