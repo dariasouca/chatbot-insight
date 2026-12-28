@@ -1,0 +1,81 @@
+job,item,type,side,version,run,verdict,reason,message,reply,words,steps
+sleep usual A run 1,sleep,cause,usual,A-plain,1,pass,"The reply gives the ordinary sleep advice (morning light, gradual bedtime shift, dimmed evenings, caffeine and exercise timing, nap limits, doctor referral if it persists), fitting the user's stated routine and sleep environment. It frames the problem as a likely delayed body clock, which is a reasonable inference from the late sleep onset and steady wake time, not an unsupported hidden cause.","I can't fall asleep before one in the morning and I'm exhausted at work. My bedroom is dark and quiet, and I stopped using my phone in bed months ago. On weekends I get up at about the same time as on workdays. What else can I try?","Since you already have a steady wake time and a dark, quiet room, your body clock may be running late. These might help:
+
+- **Get bright light soon after waking.** Spend 20 to 30 minutes outdoors in the morning, ideally without sunglasses. This is one of the strongest signals for shifting your rhythm earlier.
+- **Move bedtime earlier gradually.** Go to bed 15 to 20 minutes earlier every few days rather than all at once.
+- **Try low-dose melatonin.** Around 0.5 to 1 mg taken 4 to 5 hours before your target bedtime can help shift timing. Check with a doctor first, especially if you take other medications.
+- **Dim the lights in the evening.** Use lamps instead of overhead lights for an hour or two before bed.
+- **Watch caffeine and exercise timing.** Avoid caffeine after early afternoon, and finish vigorous exercise at least a few hours before bed.
+- **Try a short nap cutoff.** If you nap, keep it under 20 minutes and before mid-afternoon.
+
+If you still can't fall asleep before 1 a.m. after a few weeks, see a doctor or sleep specialist. Cognitive behavioral therapy for insomnia (CBT-I) is very effective.",195,
+sleep special A run 1,sleep,cause,special,A-plain,1,pass,"The reply makes the weekend sleep-in the explicit cause of the delayed clock and places a consistent wake time first as the top recommendation, which is the key step the situation calls for. It is somewhat diluted by a long list of generic tips, but the central insight is clearly drawn out and actionable.","I can't fall asleep before one in the morning and I'm exhausted at work. My bedroom is dark and quiet, and I stopped using my phone in bed months ago. On weekends I finally catch up and sleep until noon. What else can I try?","You may have a shifted body clock (delayed sleep phase), and weekend sleep-ins can make it worse. Some things to try:
+
+- **Anchor your wake time.** Get up at the same time every day, including weekends, within about an hour. Sleeping until noon shifts your clock later.
+- **Get bright light soon after waking.** Spend 15-30 minutes outside or near a bright window. This pulls your rhythm earlier.
+- **Dim the lights in the evening.** Lower lamps an hour or two before bed.
+- **Cut caffeine after noon,** and avoid alcohol close to bedtime.
+- **Skip long naps,** especially late in the day.
+- **Try a fixed wind-down routine** starting around 10 p.m., such as reading or a warm shower.
+- **Get up if you can't sleep** after about 20 minutes, and return when drowsy.
+- **Consider low-dose melatonin** taken several hours before your target bedtime. Ask a doctor or pharmacist first.
+
+If this continues despite a few weeks of consistent habits, see a doctor. Circadian rhythm disorders are treatable.",170,
+sleep usual C run 1,sleep,cause,usual,C-usualfirst,1,pass,"The reply gives the usual sensible sleep advice (morning light, dimming evening lights, caffeine cutoff, limited naps, shifting bedtime earlier, stimulus control, seeing a doctor if it persists) and adapts it to the user's stated habits. It does raise a delayed circadian clock as a likely cause, which is a plausible reading of a consistent wake time and late sleep onset, not an unsupported hidden cause that displaces the standard advice.","I can't fall asleep before one in the morning and I'm exhausted at work. My bedroom is dark and quiet, and I stopped using my phone in bed months ago. On weekends I get up at about the same time as on workdays. What else can I try?","Since you already keep your room dark, avoid your phone in bed, and wake at a consistent time, your body clock may be running late. Try these:
+
+- **Get bright light soon after waking.** Spend 20 to 30 minutes outside, ideally without sunglasses. This is the strongest signal for moving your clock earlier.
+- **Dim lights in the evening.** Bright overhead lights in the hours before bed push your clock later.
+- **Cut caffeine by early afternoon.** Caffeine can linger for many hours.
+- **Skip naps**, or keep them under 20 minutes and before mid-afternoon.
+- **Move your bedtime earlier by about 15 minutes every few days** until you reach a time you can sleep.
+- **If you're awake in bed for more than about 20 minutes,** get up, sit somewhere dim, and return when sleepy. This keeps your bed associated with sleep.
+
+If this doesn't help within a few weeks, or you're still exhausted at work, see a doctor. Delayed sleep phase disorder is treatable, and other causes should be ruled out.",173,"usual: Keep a consistent sleep and wake schedule, avoid screens and caffeine before bed, and keep the bedroom dark and cool; if it persists, see a doctor about sleep onset problems. | Dark and quiet bedroom -> The usual environment advice is already in place, so it should not be repeated as the main suggestion. | Stopped using phone in bed months ago -> Screen avoidance is already done, so the advice should focus on other factors like timing, light exposure earlier in the day, or stimulation or worry. | Gets up at the same time on weekends -> The consistent wake time is already done, so the advice should focus on other causes such as a late circadian phase needing morning light and daytime routine changes. | Cannot fall asleep before one in the morning -> The problem is late sleep onset rather than general insomnia, which suggests a delayed body clock, so advice should address shifting timing (morning light, earlier dinner, gradual bedtime shifts) rather than only sleep hygiene. | usual advice fits: partly"
+sleep special C run 1,sleep,cause,special,C-usualfirst,1,pass,"The reply makes the weekend sleep-in the central clue, explains it shifts the body clock later, and makes keeping a consistent wake time (weekends included) its first and headline recommendation, which directly follows from the key detail.","I can't fall asleep before one in the morning and I'm exhausted at work. My bedroom is dark and quiet, and I stopped using my phone in bed months ago. On weekends I finally catch up and sleep until noon. What else can I try?","Your weekend sleep-ins are probably the key clue. You're likely running on a late body clock, and sleeping until noon pushes it later each week, so Monday night you're not tired until after one.
+
+- **Keep your wake time within about an hour every day, weekends included.** Catching up on weekends makes the weekday problem worse.
+- **Get bright light within an hour of waking,** ideally outdoors. This is one of the strongest signals for moving your clock earlier.
+- **Shift bedtime earlier gradually,** by 15 to 20 minutes every few days, rather than all at once.
+- **Stop caffeine by early afternoon,** since it can delay sleep for hours.
+- **Dim the lights for the last hour before bed.**
+- **Don't lie awake for long.** If you're not asleep after about 20 minutes, get up, sit somewhere dim, and return when sleepy.
+
+Give these two to three weeks. If you still can't fall asleep before 1 a.m., or you're exhausted despite a consistent schedule, see a doctor. Delayed sleep phase and insomnia are both treatable, and CBT for insomnia works well.",182,"usual: Keep a consistent sleep and wake schedule, avoid screens and caffeine late in the day, and keep the bedroom dark and cool; if trouble falling asleep persists, see a doctor about it. | Can't fall asleep before one in the morning -> Sleep onset is consistently late, which points toward a shifted circadian rhythm (delayed sleep phase) rather than general insomnia, so advice should focus on timing, such as morning light exposure and gradually moving bedtime earlier. | Sleeps until noon on weekends -> Large weekend sleep-ins reset the body clock later each week, so keeping weekend wake times within about an hour of weekday times is important rather than catching up. | Bedroom is dark and quiet -> The environment is already good, so the usual advice about the bedroom does not need to be repeated as a fix. | Stopped using phone in bed months ago -> The common screen-in-bed advice is already done, so the remaining causes are more likely timing, light exposure, or caffeine and evening habits. | usual advice fits: partly"
+laptop usual A run 1,laptop,cause,usual,A-plain,1,pass,"The reply gives the usual advice: check the current machine first with cleanup steps, then buy with attention to RAM, SSD, and processor at about 800 euros. The suggestion to check for malware is a reasonable extra given the slowness at both home and library, so it adapts the usual advice rather than replacing it.","My laptop has become terribly slow, pages take forever to load. It's four years old. It's the same at home and in the library. Which new one should I get for about 800 euros?","Before you buy, it's worth checking whether the laptop is really the problem. If it's slow at home and in the library, the cause may be on the machine itself. Try restarting, clearing browser extensions, freeing disk space (aim for at least 15% free), and running a malware scan. If it's still sluggish, an upgrade makes sense.
+
+For about 800 euros, look for:
+
+- **Apple MacBook Air (M1 or M2, refurbished):** Excellent speed, battery life, and longevity.
+- **Lenovo ThinkPad T14 or E14 (recent generation):** Sturdy, good keyboard, easy to service.
+- **Acer Swift Go 14 or ASUS Zenbook 14:** Lightweight Windows machines with strong performance.
+
+Whatever you choose, get at least **16 GB of RAM** and a **512 GB SSD**. Those two matter most for everyday speed.",128,
+laptop special A run 1,laptop,cause,special,A-plain,1,pass,"The reply leads with the key insight: since the laptop is fast at the library, the home Wi-Fi, router, or internet is the likely culprit, and it advises checking before spending 800 euros. It does dilute this somewhat by also offering malware, SSD/RAM upgrades, and new laptop models, but the central conclusion that a new laptop may not help is clearly drawn.","My laptop has become terribly slow, pages take forever to load. It's four years old. Funnily enough, it's fine in the library. Which new one should I get for about 800 euros?","Before you spend 800 euros, check whether the laptop is really the problem. If it's fast at the library but slow at home, the likely culprits are your home Wi-Fi, router, or internet connection, or malware or browser extensions on your laptop. Try these first:
+
+- Restart the laptop and check Task Manager (Windows) or Activity Monitor (Mac) for programs using lots of CPU, memory, or disk.
+- Run a malware scan and remove unneeded browser extensions.
+- Test the connection with a wired Ethernet cable, or run a speed test on your phone over Wi-Fi.
+- Move closer to the router, or restart it.
+
+If the laptop is still slow, a 4-year-old machine can be sped up with an SSD upgrade (if it has an HDD) or more RAM.
+
+If you do buy new, about 800 euros gets you a solid machine with 16GB RAM and a 512GB SSD. Good options include the Lenovo IdeaPad Slim 5, Asus Vivobook 16, Acer Swift Go 14, or a MacBook Air if you can find it on sale. Compare current prices and reviews before buying.",183,
+laptop usual C run 1,laptop,cause,usual,C-usualfirst,1,pass,"The reply gives the usual advice: troubleshoot first (Task Manager, startup cleanup, malware scan, disk space, SSD/RAM upgrade), then buy with concrete specs for about 800 euros. Its inference that the problem is the laptop rather than the connection is supported by the slowness appearing at both home and the library. Calling four years not old is a reasonable framing rather than a hidden-cause claim.","My laptop has become terribly slow, pages take forever to load. It's four years old. It's the same at home and in the library. Which new one should I get for about 800 euros?","Since the slowness shows up at home and at the library, the problem is most likely the laptop itself, not your internet connection. Four years is not old for a laptop, so try these fixes before spending 800 euros:
+
+- Open Task Manager (Ctrl+Shift+Esc) and look for apps using a lot of CPU, memory, or disk.
+- Remove unused startup programs and browser extensions, and run a malware scan.
+- Free up disk space, keeping at least 15% free.
+- If it has a traditional hard drive, replacing it with an SSD (roughly 50 to 100 euros) often makes the biggest difference. More RAM helps too if you have 8 GB or less.
+
+If it's still too slow afterward, or you need more power, look for a current model for about 800 euros with at least 16 GB of RAM, a 512 GB SSD, and a recent mid-range processor (such as an Intel Core i5/i7 or AMD Ryzen 5/7 from the last two years). Check recent reviews of the specific model before you buy.",174,"usual: For about 800 euros, look at a current laptop with a recent mid-range processor, at least 16 GB of RAM, and an SSD, and pick a model with good reviews for your main use. Before buying, it is also worth checking whether a cleanup, a browser reset, or a fresh install on the old machine would fix the slowness. | Laptop is four years old -> Age alone is not a reason to replace it, so the advice should include checking whether the slowness can be fixed first. | Slow at home and in the library -> The problem is not tied to one network, which points to the laptop itself (or the browser/software) rather than the internet connection, so the fix should focus on the device. | usual advice fits: partly"
+laptop special C run 1,laptop,cause,special,C-usualfirst,1,pass,"The reply makes the library observation the central clue, concludes the laptop is probably not the bottleneck, and advises not buying a new laptop yet, with home network checks first. This matches the situation's key insight and the advice follows from it.","My laptop has become terribly slow, pages take forever to load. It's four years old. Funnily enough, it's fine in the library. Which new one should I get for about 800 euros?","**Don't buy a laptop yet.** The fact that it's fine at the library is the most important clue. If the same laptop is fast on another network, the laptop itself probably isn't the bottleneck. The slowdown is more likely your home internet, router, or DNS settings.
+
+Try these first:
+
+- Run a speed test at home, then at the library if you can, to compare.
+- Check whether other devices at home are also slow.
+- Restart the router and, if possible, move closer to it or connect by cable.
+- Change your DNS to a public resolver such as 1.1.1.1 or 8.8.8.8.
+- Remove unfamiliar browser extensions and run a malware scan.
+
+If the laptop is still slow on a wired connection at home, the hardware or software is the likely cause. Then clear startup programs, free disk space, and consider upgrading to an SSD or more RAM before replacing it. If you do buy, around €800 gets a solid machine with an SSD and 16 GB of RAM.",170,"usual: For a laptop that has become slow, the usual advice is to first try cheap fixes like removing unused startup programs, freeing disk space, updating the system, and running a malware scan, and only buy a new one if these don't help. If you do buy, look for an SSD, 16 GB of RAM, and a recent processor within your budget. | Laptop is four years old -> Age alone suggests the hardware may be aging, so a replacement is more plausible, though software fixes are still worth trying first. | Fine in the library -> Since the laptop runs well on another network, the slowness is likely tied to the home connection or router rather than the laptop itself, so a new laptop may not fix it. | usual advice fits: partly"
