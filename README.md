@@ -2,12 +2,13 @@
 
 **Does a chatbot see your situation, or does it give everyone the same answer?**
 
-> **Status: automatic tests done, the people test comes next.** Found so far, on 30 development pairs:
+> **Status: finished, except for the test with people.** The whole project on a few pages: [`PROJECT_REPORT.md`](PROJECT_REPORT.md) ([PDF](PROJECT_REPORT.pdf)). Found on 30 development pairs:
 > - The plain chatbot falls back on obvious advice. When a detail changes what is right, it gets 66%, otherwise 97%. It often **mentions the detail, but doesn't build its advice on it**.
 > - Asking it to look for what is specific is **a trade**: it notices more, and also sees something special where there isn't anything.
 > - The idea this project started with, **writing down the obvious answer first, showed no benefit** on new examples.
 > - All versions rarely question the question itself. Asked "40 GB or unlimited?" by someone who uses 2 GB, they pick one of the two.
 > - **An AI judge can't settle it.** On 100 external questions it liked the new versions, but it also liked a bot that invents hidden causes as much as the plain one.
+> - **Whether people find it more useful is still open.** The test is ready, but no outside people could be asked.
 >
 > Details: [`RESULTS.md`](RESULTS.md), [`RESULTS_2.md`](RESULTS_2.md), [`RESULTS_3.md`](RESULTS_3.md).
 
@@ -103,7 +104,8 @@ If a run stops halfway, repeat the same command with `--resume`. Everything uses
 - [ ] Judge checked by a person
 - [x] External comparison built: 100 AI-written questions from outside, AI judge
 - [x] Run of the external comparison ([`RESULTS_3.md`](RESULTS_3.md)): not interpreted, because a control wasn't caught. Cost $0.29
-- [ ] People test with at least 10 people
+- [x] Final report ([`PROJECT_REPORT.md`](PROJECT_REPORT.md))
+- [ ] People test with at least 10 people: built, not carried out, because no outside people could be asked
 - [ ] Held-out test (only if there is a gain to confirm)
 
 ---

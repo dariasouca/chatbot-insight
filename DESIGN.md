@@ -72,6 +72,10 @@ The match test failed rule 1, and P and C were near the top of the pairs test. S
 
 The match test is dropped, as announced. The held-out pairs stay unused until there is a gain to confirm. The people test compares A and C, with the unchanged rule 7. The results are scored once, when everyone has answered, and nobody is added afterwards because of the result: [`RESULTS_2.md`](RESULTS_2.md#what-comes-next).
 
+### The people test wasn't carried out
+
+No outside people could be asked. Rule 7 therefore stays undecided, and nothing else takes its place: neither the pairs test nor an AI judge can answer it.
+
 ### The external comparison
 
 Added before the people test. 100 requests for advice, written by another AI model and brought in from outside ([`scenarios/external.yaml`](scenarios/external.yaml)). The bots answer, and an AI judge chooses between each version and A.
