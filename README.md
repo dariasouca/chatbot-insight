@@ -7,8 +7,9 @@
 > - Asking it to look for what is specific is **a trade**: it notices more, and also sees something special where there isn't anything.
 > - The idea this project started with, **writing down the obvious answer first, showed no benefit** on new examples.
 > - All versions rarely question the question itself. Asked "40 GB or unlimited?" by someone who uses 2 GB, they pick one of the two.
+> - **An AI judge can't settle it.** On 100 external questions it liked the new versions, but it also liked a bot that invents hidden causes as much as the plain one.
 >
-> Details: [`RESULTS.md`](RESULTS.md), [`RESULTS_2.md`](RESULTS_2.md).
+> Details: [`RESULTS.md`](RESULTS.md), [`RESULTS_2.md`](RESULTS_2.md), [`RESULTS_3.md`](RESULTS_3.md).
 
 ## The problem
 
@@ -101,7 +102,7 @@ If a run stops halfway, repeat the same command with `--resume`. Everything uses
 - [x] Second development run ([`RESULTS_2.md`](RESULTS_2.md)): the idea isn't confirmed, match test dropped. Cost $0.38
 - [ ] Judge checked by a person
 - [x] External comparison built: 100 AI-written questions from outside, AI judge
-- [ ] Run of the external comparison
+- [x] Run of the external comparison ([`RESULTS_3.md`](RESULTS_3.md)): not interpreted, because a control wasn't caught. Cost $0.29
 - [ ] People test with at least 10 people
 - [ ] Held-out test (only if there is a gain to confirm)
 

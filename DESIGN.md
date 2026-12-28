@@ -98,7 +98,7 @@ Written down before the run:
 
 ## Cost
 
-The first run cost $0.19 (pairs, 784 calls) and $0.16 (match, 960 calls). The second cost $0.22 and $0.16. That makes $0.74 in total, with the trial. The real figure is saved next to every result.
+The first run cost $0.19 (pairs, 784 calls) and $0.16 (match, 960 calls). The second cost $0.22 and $0.16. The external comparison cost $0.29. That makes $1.03 in total, with the trial. The real figure is saved next to every result.
 
 ## Earlier research
 
