@@ -177,8 +177,8 @@ def test_match_table():
 def ask_people(tmp_path, choose):
     """Ten people with two questions each. choose(key of one question) -> better"""
     for n in range(10):
-        f = tmp_path / f"p{n}.yaml"
-        f.write_text(f"person: p{n}\nquestions: ['One?', 'Two <b>?']")
+        f = tmp_path / f"p{n}.txt"
+        f.write_text("One: is it?\n---\nTwo <b>?\n")
         people.make(f, ["A", "C"], FakeLLM("An answer </script>"), FakeLLM())
         key = json.loads((tmp_path / f"p{n}.key.json").read_text())["key"]
         answers = [{"better": choose(k), "new": "both", "wrong": "neither"} for k in key]
@@ -211,7 +211,13 @@ def test_page_is_blind_and_safe(tmp_path):
 def test_a_sent_page_keeps_its_key(tmp_path):
     ask_people(tmp_path, lambda k: "same")
     with pytest.raises(SystemExit):
-        people.make(tmp_path / "p0.yaml", ["A", "C"], FakeLLM(), FakeLLM())
+        people.make(tmp_path / "p0.txt", ["A", "C"], FakeLLM(), FakeLLM())
+
+
+def test_questions_are_plain_text(tmp_path):
+    f = tmp_path / "anna.txt"
+    f.write_text("My problem: it's \"odd\" - really.\n\nSecond paragraph?\n\n---\n\n# Two?\n---\n")
+    assert people.load_questions(f) == ("anna", ['My problem: it\'s "odd" - really.\n\nSecond paragraph?', "# Two?"])
 
 
 # --- checking the judge ---

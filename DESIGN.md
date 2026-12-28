@@ -70,7 +70,7 @@ The match test failed rule 1, and P and C were near the top of the pairs test. S
 
 ### Changed after the second run
 
-The match test is dropped, as announced. The held-out pairs stay unused until there is a gain to confirm. The people test goes ahead with the unchanged rule 7: [`RESULTS_2.md`](RESULTS_2.md#what-comes-next).
+The match test is dropped, as announced. The held-out pairs stay unused until there is a gain to confirm. The people test compares A and C, with the unchanged rule 7. The results are scored once, when everyone has answered, and nobody is added afterwards because of the result: [`RESULTS_2.md`](RESULTS_2.md#what-comes-next).
 
 ## Known limits
 

@@ -92,7 +92,7 @@ If a run stops halfway, repeat the same command with `--resume`. Everything uses
 
 ## Status
 
-- [x] Six versions, three tests, 24 automatic checks
+- [x] Six versions, three tests, 25 automatic checks
 - [x] Reading rules written down before the first run
 - [x] First development run ([`RESULTS.md`](RESULTS.md)): looking for what is specific helps; match test too easy. Cost $0.36
 - [x] Harder pairs and match groups, bots unchanged

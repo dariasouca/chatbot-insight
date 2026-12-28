@@ -1,6 +1,6 @@
 """The people test: which answer helps a real person more with their own question?
 
-    python -m insightbot.people make people/private/anna.yaml      # two answers per question, one page to send
+    python -m insightbot.people make people/private/*.txt      # two answers per question, one page to send
     python -m insightbot.people score people/private/answers/*.json
 
 make   asks two versions every question in the file and writes
@@ -15,9 +15,8 @@ import argparse
 import html
 import json
 import random
+import re
 from pathlib import Path
-
-import yaml
 
 from .bot import VERSIONS, make_bot
 from .llm import HELPER_MODEL, TEST_MODEL, USAGE, ClaudeLLM, FakeLLM
@@ -33,11 +32,12 @@ ASK = (
 
 
 def load_questions(path: Path) -> tuple[str, list[str]]:
-    data = yaml.safe_load(path.read_text(encoding="utf-8"))
-    questions = [str(q).strip() for q in data.get("questions") or [] if str(q).strip()]
-    if not data.get("person") or not questions:
-        raise SystemExit(f"{path}: please fill in 'person' and at least one question.")
-    return str(data["person"]), questions
+    """The file name is the person. Questions are separated by a line with only dashes."""
+    text = path.read_text(encoding="utf-8-sig")
+    questions = [q.strip() for q in re.split(r"(?m)^[ \t]*[-\u2013\u2014]+[ \t]*$", text) if q.strip()]
+    if not questions:
+        raise SystemExit(f"{path}: there are no questions in this file.")
+    return path.stem, questions
 
 
 def make(path: Path, versions: list[str], llm, helper) -> Path:
@@ -98,7 +98,7 @@ document.querySelector("form").addEventListener("submit", e => {{
   for (let n = 0; n < {len(shown)}; n++) answers.push(Object.fromEntries(names.map(k => [k, data.get(n + "-" + k)])));
   const a = document.createElement("a");
   a.href = URL.createObjectURL(new Blob([JSON.stringify({{person: {who}, answers}})], {{type: "application/json"}}));
-  a.download = "my_answers.json";
+  a.download = {who} + ".json";
   a.click();
 }});
 </script></body></html>"""
@@ -179,7 +179,12 @@ def main() -> None:
     llm = FakeLLM("A fake answer.") if args.fake else ClaudeLLM(TEST_MODEL)
     helper = FakeLLM() if args.fake else ClaudeLLM(HELPER_MODEL, effort="low")
     for f in args.files:
-        print(f"Send this page: {make(f, args.versions, llm, helper)}")
+        if f.with_suffix(".key.json").exists():
+            print(f"{f.stem}: already done, not changed.")
+            continue
+        _, questions = load_questions(f)
+        print(f"{f.stem}: {len(questions)} question(s) ...", flush=True)
+        print(f"  Send this page: {make(f, args.versions, llm, helper)}")
     if not args.fake:
         print(USAGE.report())
 
